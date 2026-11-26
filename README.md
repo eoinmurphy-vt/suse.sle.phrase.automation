@@ -76,7 +76,9 @@ The badges above show the current automation state for each workflow action:
    * Restores the protected entity references: `{{ent:productnumber}}` → `&productnumber;`
    * Makes the XML declaration match the English source. Phrase TMS adds
      `<?xml version='1.0' encoding='UTF-8'?>` to files that have no declaration; it is removed again
-   * Sets `xml:lang` to the target language, for example `xml:lang="en"` → `xml:lang="de"`
+   * Sets `xml:lang` to the target locale, for example `xml:lang="en"` → `xml:lang="de-de"`
+     (`pt-br`, `zh-cn`, …; SUSE's stylesheets need language and region, even though the language
+     folders use 2-letter codes)
      (switch off with the variable `SET_XML_LANG` = `false`)
    * Copies the untranslated entity files (`generic-entities.ent`, `product-entities.ent`, …) unchanged
      from `source/` into every language folder, so `../common/generic-entities.ent` resolves
@@ -85,6 +87,12 @@ The badges above show the current automation state for each workflow action:
      file is named in the log; all other files are still written
    * Logs a warning if the DOCTYPE or the entity references (`&productname;` …) differ from the
      English file in `processed/`
+   * Logs a warning if translated text sits directly in an element that has no text of its own in
+     the English, for example outside `<phrase>` in a `<textobject>` (DocBook validation fails)
+   * Logs a warning if a heading or list term (`<title>`, `<term>`, …) starts with a lowercase
+     letter where the English starts with a capital (not checked for Japanese, Chinese, Korean)
+   * Warnings do not stop delivery: check the `Warnings=` count in the summary line of the run
+     before running `Sync Changes to External Repos`
    * Writes the final files into `final/<client-id>/<language>/`
 
 5. **Delivery Stage** (`sync-to-client-repo.yml`)

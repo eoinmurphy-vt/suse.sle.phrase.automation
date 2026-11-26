@@ -177,6 +177,26 @@ def check_wellformed(text):
     return None
 
 
+# Stands in for a custom entity reference (&name;) when a file is parsed for the
+# comparison checks. It is not a letter and not whitespace.
+ENTITY_MARK = "⁣"
+
+
+def parse_for_checks(text):
+    """Parse an XML file for the comparison checks in postprocess_xml.py.
+
+    The DOCTYPE is removed and every custom entity reference becomes ENTITY_MARK,
+    so a title that starts with &agama; can be told apart from one that starts
+    with a word. Returns the root element, or None if the file does not parse.
+    """
+    probe = _DOCTYPE_RE.sub("", text.lstrip("﻿"), count=1)
+    probe = _ENTITY_REF_RE.sub(ENTITY_MARK, probe)
+    try:
+        return ET.fromstring(probe.encode("utf-8"))
+    except ET.ParseError:
+        return None
+
+
 def check_ent(text):
     """Return the lines of an .ent file that Phrase TMS would not import.
 

@@ -10,6 +10,8 @@ For every file it:
   * sets xml:lang to the target language (XML only)
   * checks the file is still well-formed; broken files are NOT delivered
   * warns if the DOCTYPE or the entity references differ from the English source
+  * warns about text that moved out of its element (DocBook validation fails) and about
+    headings that start lowercase where the English starts with a capital
 """
 import datetime
 import os
@@ -73,18 +75,37 @@ def get_target_lang(phrase_folder):
     return folder.split("_")[0]
 
 
+def get_xml_lang(phrase_folder):
+    """
+    Determines the xml:lang value written into the translated XML files.
+    - Standard: the full locale, lowercase with a hyphen (de_de -> de-de, pt_br -> pt-br, zh_cn -> zh-cn).
+      SUSE's stylesheets need the language and region: 2-letter codes (zh, pt) produce empty HTML.
+    - Exceptions: see below
+    """
+    folder = phrase_folder.lower().replace("-", "_")
+
+    # EXCEPTIONS: Phrase locales whose xml:lang must differ from the default
+    exceptions = {}
+
+    if folder in exceptions:
+        return exceptions[folder]
+
+    return folder.replace("_", "-")
+
+
 def split_path(rel: str):
     """
     Input structure from Phrase: translated/fr_fr/suse-repo-b/path/to/file.xml
-    Returns (lang_code, repo_id, content_path) or None if the path is too short.
+    Returns (lang_code, xml_lang, repo_id, content_path) or None if the path is too short.
+    lang_code is the delivery folder (fr), xml_lang the value for xml:lang (fr-fr).
     """
     parts = rel.split(os.sep)
     if len(parts) < 3:
         return None
-    return get_target_lang(parts[0]), parts[1], os.path.join(*parts[2:])
+    return get_target_lang(parts[0]), get_xml_lang(parts[0]), parts[1], os.path.join(*parts[2:])
 
 
-def finalize_xml(text, lang_code, reference, rel):
+def finalize_xml(text, xml_lang, reference, rel):
     """Return (text, error). error is set if the file must not be delivered."""
     # Put back the entity references that preprocess_xml.py protected in attribute values
     text, _ = common.restore_attr_entities(text)
@@ -100,7 +121,7 @@ def finalize_xml(text, lang_code, reference, rel):
         return text, f"not well-formed XML: {error}"
 
     if SET_XML_LANG:
-        text = XML_LANG_RE.sub(lambda m: f"{m.group(1)}{m.group(2)}{lang_code}{m.group(2)}", text)
+        text = XML_LANG_RE.sub(lambda m: f"{m.group(1)}{m.group(2)}{xml_lang}{m.group(2)}", text)
 
     if reference is not None:
         if common.doctype_of(text) != common.doctype_of(reference):
@@ -110,7 +131,75 @@ def finalize_xml(text, lang_code, reference, rel):
             missing = sorted(set(r for r in src_refs if src_refs.count(r) > tgt_refs.count(r)))
             added = sorted(set(r for r in tgt_refs if tgt_refs.count(r) > src_refs.count(r)))
             warn(f"{rel}: entity references differ from the English source. Fewer: {missing or '-'}  More: {added or '-'}")
+        compare_with_source(common.parse_for_checks(reference), common.parse_for_checks(text), xml_lang, rel)
     return text, None
+
+
+# Languages without upper and lower case: the lowercase title check is skipped for them.
+CASELESS_LANGUAGES = ("ja", "zh", "ko")
+# Headings and list terms: these should start with a capital letter if the English does.
+HEADING_ELEMENTS = {"title", "subtitle", "term", "glossterm", "bridgehead"}
+# Inline elements (the inline lists of the Phrase TMS XML filter). Word order in the translation
+# can legitimately move them, so the "text outside its element" check skips them.
+INLINE_ELEMENTS = set("""phrase emphasis link guimenu guibutton guilabel guisubmenu menuchoice quote firstterm
+    citetitle abbrev acronym footnote superscript subscript trademark command literal filename replaceable option
+    systemitem envar code uri keycap keycombo application package prompt productname xref co varname constant
+    userinput computeroutput parameter tag orgname remark""".split())
+_FIRST_LETTER_RE = re.compile(r"[^\W\d_]")
+
+
+def _local(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def _own_text(element):
+    """The text directly inside an element, without the text of its child elements."""
+    return (element.text or "") + "".join(child.tail or "" for child in element)
+
+
+def _short(text, length=80):
+    text = " ".join(text.replace(common.ENTITY_MARK, "&…;").split())
+    return text if len(text) <= length else text[:length] + "…"
+
+
+def _aligned(ref_root, tgt_root):
+    """Pairs of English and translated elements. Elements are matched by their position
+    in the document; where the translation added or lost elements, the pairs around
+    the difference are left out."""
+    import difflib
+    ref, tgt = list(ref_root.iter()), list(tgt_root.iter())
+    matcher = difflib.SequenceMatcher(None, [e.tag for e in ref], [e.tag for e in tgt], autojunk=False)
+    for op, i1, i2, j1, j2 in matcher.get_opcodes():
+        if op == "equal":
+            yield from zip(ref[i1:i2], tgt[j1:j2])
+
+
+def _first_letter(element):
+    """First letter of an element's text, or None if it starts with an entity or has no letter."""
+    text = "".join(element.itertext()).lstrip()
+    if not text or text.startswith(common.ENTITY_MARK):
+        return None
+    m = _FIRST_LETTER_RE.search(text)
+    return m.group(0) if m else None
+
+
+def compare_with_source(ref_root, tgt_root, xml_lang, rel):
+    """Warnings for translation problems that still give valid XML."""
+    if ref_root is None or tgt_root is None:
+        return
+    check_case = not xml_lang.lower().startswith(CASELESS_LANGUAGES)
+    for ref, tgt in _aligned(ref_root, tgt_root):
+        name = _local(ref.tag)
+        # Text that moved out of its element, for example out of <phrase> into <textobject>.
+        # DocBook does not allow text in these places, so the file fails validation.
+        if name not in INLINE_ELEMENTS and not _own_text(ref).strip() and _own_text(tgt).strip():
+            warn(f"{rel}: text outside its element, directly in <{name}>: \"{_short(_own_text(tgt))}\"")
+        # Headings that start with a lowercase letter where the English starts with a capital
+        if check_case and name in HEADING_ELEMENTS:
+            en, tr = _first_letter(ref), _first_letter(tgt)
+            if en and tr and en.isupper() and tr.islower():
+                warn(f"{rel}: <{name}> starts with a lowercase letter: \"{_short(''.join(tgt.itertext()))}\" "
+                     f"(English: \"{_short(''.join(ref.itertext()))}\")")
 
 
 def finalize_ent(text, reference):
@@ -156,7 +245,7 @@ for src_path in sorted(files_to_process):
         stats["skipped"] += 1
         continue
 
-    lang_code, repo_id, content_path = location
+    lang_code, xml_lang, repo_id, content_path = location
 
     # If a specific product was typed in, and this file doesn't match it, skip it
     if TARGET_PRODUCT and repo_id != TARGET_PRODUCT:
@@ -175,7 +264,7 @@ for src_path in sorted(files_to_process):
     if common.file_kind(src_path) == "xml":
         if reencoded:
             text = common.declare_utf8(text)
-        text, error = finalize_xml(text, lang_code, reference, rel)
+        text, error = finalize_xml(text, xml_lang, reference, rel)
     else:
         text, error = finalize_ent(text, reference)
 
