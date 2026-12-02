@@ -130,7 +130,7 @@ in the assembly -->
         Utilisez le fichier parmfile suivant pour démarrer l'installation :
       </para>
       <example>
-        <title>exemple de fichier « parmfile »</title>
+        <title>Exemple de fichier « parmfile »</title>
 <screen>cio_ignore=all,!condev,<replaceable>!0.0.0160</replaceable><co xml:id="co-parmfile-cio-ignore"/>
 rd.zdev=<replaceable>dasd,0.0.0160</replaceable><co xml:id="co-parmfile-activate-dasd"/>
 rd.zdev=<replaceable>qeth,0.0.0800:0.0.0801:0.0.0802,layer2=1,portno=0</replaceable><co xml:id="co-parmfile-activate-qeth"/>
