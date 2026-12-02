@@ -30,7 +30,7 @@
     <title>&agama;インストーラの認証設定</title>
     <mediaobject>
       <textobject role="description">
-        認証設定ページを示す&productname; &productnumber;用&agama;インストーラの<phrase>スクリーンショット。管理者アカウントの設定やルートログイン方法の設定を行うオプションがあります。</phrase>
+        <phrase>認証設定ページを示す&productname; &productnumber;用&agama;インストーラのスクリーンショット。管理者アカウントの設定やルートログイン方法の設定を行うオプションがあります。</phrase>
       </textobject>
       <imageobject role="fo">
         <imagedata os="sles;sles4nvidia" fileref="agama-installation-sles-authentication.png" width="100%"/>
@@ -96,7 +96,7 @@
       <title>&agama;インストーラ&rootuser;認証設定</title>
       <mediaobject>
         <textobject role="description">
-          &rootuser;ログイン設定ページを示す&productname; &productnumber;用&agama;インストーラの<phrase>スクリーンショット。パスワードの入力、確認、およびSSH公開鍵用の入力フィールドが用意されています。</phrase>
+          <phrase>&rootuser;ログイン設定ページを示す&productname; &productnumber;用&agama;インストーラのスクリーンショット。パスワードの入力、確認、およびSSH公開鍵用の入力フィールドが用意されています。</phrase>
         </textobject>
         <imageobject role="fo">
           <imagedata os="sles;sles4nvidia" fileref="agama-installation-sles-authentication-root.png" width="100%"/>
