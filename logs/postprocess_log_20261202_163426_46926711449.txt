@@ -1,0 +1,8 @@
+Postprocess started: 2026-12-02 16:34:26.242087
+
+✓ Processed: fr_fr/DC-SLES-ppc-agama-based-installation/references/deployment-manual-network.xml -> final/DC-SLES-ppc-agama-based-installation/fr/references/deployment-manual-network.xml
+✓ Processed: fr_fr/DC-SLES-ppc-agama-based-installation/tasks/deployment-booting.xml -> final/DC-SLES-ppc-agama-based-installation/fr/tasks/deployment-booting.xml
+✓ Processed: fr_fr/DC-SLES-ppc-agama-based-installation/tasks/deployment-manual-start-installation.xml -> final/DC-SLES-ppc-agama-based-installation/fr/tasks/deployment-manual-start-installation.xml
+
+=== Postprocess Complete ===
+Summary: Processed=3, Copied unchanged=0, Warnings=0, Errors=0, Skipped=0
