@@ -11,14 +11,14 @@
 <!-- refer to README.md for file and id naming conventions -->
 <!-- metadata is dealt with on the assembly level -->
 <topic xml:id="reference-deployment-manual-network"
- role="reference" xml:lang="fr"
+ role="reference" xml:lang="fr-fr"
  xmlns="http://docbook.org/ns/docbook" version="5.2"
  xmlns:its="http://www.w3.org/2005/11/its"
  xmlns:xi="http://www.w3.org/2001/XInclude"
  xmlns:xlink="http://www.w3.org/1999/xlink"
  xmlns:trans="http://docbook.org/ns/transclusion">
   <info>
-   <title>configuration du réseau</title>
+   <title>Configuration du réseau</title>
     <meta name="maintainer" content="cwickert@suse.com" its:translate="no"/>
     <abstract><!-- can be changed via merge in the assembly -->
       <para>
