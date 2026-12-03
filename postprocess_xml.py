@@ -281,10 +281,11 @@ for src_path in sorted(files_to_process):
     log(f"✓ Processed: {rel} -> {dst_path}")
 
 
-def copy_unchanged_entity_files():
-    """Copy the non-translated entity files (generic-entities.ent, ...) from the English
-    source into every delivered language folder, so the DOCTYPE of the translated files
-    (../common/generic-entities.ent) resolves."""
+def copy_unchanged_files():
+    """Copy the files that are not translated (generic-entities.ent, ...,
+    license_gfdl1.2.xml) from the English source into every delivered language folder,
+    so the references in the translated files (../common/generic-entities.ent,
+    ../common/license_gfdl1.2.xml) resolve."""
     if not os.path.isdir(SOURCE_DIR):
         return
     for repo_id in sorted(os.listdir(DST_DIR)):
@@ -293,7 +294,7 @@ def copy_unchanged_entity_files():
             continue
         if TARGET_PRODUCT and repo_id != TARGET_PRODUCT:
             continue
-        files = [p for p in Path(src_repo).rglob("*.ent") if common.is_copied_unchanged(str(p))]
+        files = [p for p in Path(src_repo).rglob("*") if p.is_file() and common.is_copied_unchanged(str(p))]
         for lang_dir in sorted(p for p in Path(dst_repo).iterdir() if p.is_dir()):
             for p in files:
                 dst = lang_dir / p.relative_to(src_repo)
@@ -306,7 +307,7 @@ def copy_unchanged_entity_files():
                 log(f"✓ Copied unchanged: {p} -> {dst}")
 
 
-copy_unchanged_entity_files()
+copy_unchanged_files()
 
 log(f"\n=== Postprocess Complete ===")
 log(f"Summary: Processed={stats['processed']}, Copied unchanged={stats['copied']}, Warnings={stats['warnings']}, Errors={stats['errors']}, Skipped={stats['skipped']}")

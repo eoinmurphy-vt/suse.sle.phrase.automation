@@ -10,6 +10,9 @@ import xml.etree.ElementTree as ET
 # --- WHICH FILES GO TO PHRASE TMS ---
 # XML files that are never translated (editor schema-location files).
 SKIP_FILES = [n.strip() for n in os.getenv("SKIP_FILES", "schemas.xml").split(",") if n.strip()]
+# XML files that are not translated but are delivered in English into every language
+# folder, because the translated files refer to them (the GFDL license text, by client request).
+COPY_UNCHANGED_FILES = [n.strip() for n in os.getenv("COPY_UNCHANGED_FILES", "license_gfdl1.2.xml").split(",") if n.strip()]
 # Only the localizable entity files are translated. This must stay in line with the
 # "Filename and extension (regexp)" of the Phrase TMS custom file type (l10n-.*\.ent).
 ENT_PATTERN = os.getenv("ENT_PATTERN", "l10n-*.ent")
@@ -68,10 +71,12 @@ def restore_attr_entities(text):
 
 
 def is_copied_unchanged(path):
-    """True for entity files that are not translated but must be delivered with the
-    translations (generic-entities.ent, product-entities.ent, ...): the translated
-    files load them through their DOCTYPE."""
+    """True for files that are not translated but must be delivered with the
+    translations: the entity files the translated files load through their DOCTYPE
+    (generic-entities.ent, product-entities.ent, ...) and COPY_UNCHANGED_FILES."""
     name = os.path.basename(path)
+    if name in COPY_UNCHANGED_FILES:
+        return True
     return name.endswith(".ent") and not fnmatch.fnmatch(name, ENT_PATTERN)
 
 
@@ -79,7 +84,7 @@ def file_kind(path):
     """Return 'xml', 'ent' or None (None = not sent for translation)."""
     name = os.path.basename(path)
     if name.endswith(".xml"):
-        return None if name in SKIP_FILES else "xml"
+        return None if name in SKIP_FILES or name in COPY_UNCHANGED_FILES else "xml"
     if name.endswith(".ent"):
         return "ent" if fnmatch.fnmatch(name, ENT_PATTERN) else None
     return None

@@ -37,7 +37,8 @@ The badges above show the current automation state for each workflow action:
 | `l10n-*.ent`                 | Yes                | Imported by the Phrase TMS custom file type `l10n-.*\.ent` (TXT)   |
 | `schemas.xml`                | No                 | Editor schema locations, nothing to translate                      |
 | Any other `*.ent`            | No                 | For example `generic-entities.ent`: not translated, copied unchanged into every language folder, because the translated files load them |
-| Images and all other files   | No                 | Not synced                                                         |
+| `license_gfdl1.2.xml`        | No                 | GFDL license text, kept in English at the client's request: copied unchanged into every language folder, because the articles refer to it. Change the list with the variable `COPY_UNCHANGED_FILES` (comma-separated file names) |
+| `DC-*` build files, images and all other files | No | Not synced and not delivered                         |
 
 ---
 
@@ -80,8 +81,9 @@ The badges above show the current automation state for each workflow action:
      (`pt-br`, `zh-cn`, …; SUSE's stylesheets need language and region, even though the language
      folders use 2-letter codes)
      (switch off with the variable `SET_XML_LANG` = `false`)
-   * Copies the untranslated entity files (`generic-entities.ent`, `product-entities.ent`, …) unchanged
-     from `source/` into every language folder, so `../common/generic-entities.ent` resolves
+   * Copies the untranslated files (`generic-entities.ent`, `product-entities.ent`, …, `license_gfdl1.2.xml`)
+     unchanged from `source/` into every language folder, so `../common/generic-entities.ent` and
+     `../common/license_gfdl1.2.xml` resolve
    * **Does not deliver** a file that is broken: XML that is no longer well-formed, or an `.ent` file
      whose `<!ENTITY …>` lines or entity names were damaged. The run is marked as failed and the
      file is named in the log; all other files are still written
@@ -244,7 +246,7 @@ This variable contains the client‑specific repository configuration as a **JSO
   * `postprocess_xml.py`
   * `l10n_common.py`
 * Encoding: **Unix-compatible UTF-8**
-* The XML files load their entities from `../common/generic-entities.ent`. That file is not translated and not delivered by this pipeline; the client repository must provide it next to each language's files.
+* The XML files load their entities from `../common/generic-entities.ent`. That file is not translated; postprocess copies it unchanged into every language folder.
 
 ---
 
