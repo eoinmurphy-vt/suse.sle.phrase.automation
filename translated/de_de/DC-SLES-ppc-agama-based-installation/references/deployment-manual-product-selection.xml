@@ -59,6 +59,37 @@
         <para>
           Das Root-Dateisystem ist schreibgeschützt. Updates werden atomar auf einen neuen Snapshot angewendet. Der Snapshot wird nach einem Neustart aktiv.
         </para>
+        <important os="sles4sap">
+          <title>Der unveränderliche Modus wird für herkömmliche &sap;-Workloads nicht unterstützt</title>
+          <para>
+            Das Ausführen herkömmlicher &sap;-Software-Stacks im unveränderlichen Modus wird nicht unterstützt. Dies umfasst Folgendes:
+          </para>
+          <itemizedlist>
+            <listitem>
+              <para>
+                &sap;-spezifische Pakete einschließlich <package>saptune</package> und <package>Trento</package>
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                &sap;-Schemata
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                &ansible;-Automatisierung für &sap;
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Ausführung von &hana;, &s4h; und &netweaver;
+              </para>
+            </listitem>
+          </itemizedlist>
+          <para>
+            &sap;-Software, die in Containern läuft (wie &sap; Edge Integration Cell), wird im unveränderlichen Modus unterstützt.
+          </para>
+        </important>
       </listitem>
     </varlistentry>
   </variablelist>
