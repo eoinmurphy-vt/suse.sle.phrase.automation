@@ -11,6 +11,14 @@ permissions:
   contents: write
   pull-requests: write
 
+# Phrase TMS commits every exported file separately, so a large export starts
+# hundreds of runs. Each run copies the whole translated/ folder from the incoming
+# branch, so only the newest one matters: allow one run at a time per incoming
+# branch, and keep only the newest waiting run (GitHub cancels older waiting runs).
+concurrency:
+  group: pull-from-${{ github.ref_name }}
+  cancel-in-progress: false
+
 env:
   TRANSLATED_DIR: ${{ vars.TRANSLATED_DIR || 'translated' }}
   # Target `dev` if the incoming branch has dev in the name, else target `main`
