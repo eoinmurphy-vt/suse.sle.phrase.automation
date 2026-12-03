@@ -1,0 +1,176 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/transactional-update-usage.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/transactional-update-usage.xml
+Completed at 2026-12-03 17:39:05.010655
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/valkey-cli-tool.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/valkey-cli-tool.xml
+Completed at 2026-12-03 17:39:05.034097
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/vhostmd_configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/vhostmd_configuration.xml
+Completed at 2026-12-03 17:39:05.057005
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virt-components-installation-patterns.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virt-components-installation-patterns.xml
+Completed at 2026-12-03 17:39:05.079554
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virt-crash-dump.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virt-crash-dump.xml
+Completed at 2026-12-03 17:39:05.102066
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virt-help.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virt-help.xml
+Completed at 2026-12-03 17:39:05.124602
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virt-logs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virt-logs.xml
+Completed at 2026-12-03 17:39:05.147063
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virt-v2v-vmware-migration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virt-v2v-vmware-migration.xml
+Completed at 2026-12-03 17:39:05.169958
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtual-disk-cache-modes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtual-disk-cache-modes.xml
+Completed at 2026-12-03 17:39:05.192507
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtual-guestfs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtual-guestfs.xml
+Completed at 2026-12-03 17:39:05.216853
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtual-qemu-ga.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtual-qemu-ga.xml
+Completed at 2026-12-03 17:39:05.239736
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtual-qemu-tpm.xml
+Protected 5 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtual-qemu-tpm.xml
+Completed at 2026-12-03 17:39:05.262773
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtualization-io.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtualization-io.xml
+Completed at 2026-12-03 17:39:05.286485
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtualization-modes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtualization-modes.xml
+Completed at 2026-12-03 17:39:05.309824
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtualization-spice-removal.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtualization-spice-removal.xml
+Completed at 2026-12-03 17:39:05.333540
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/virtualization-support.xml
+Protected 3 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/virtualization-support.xml
+Completed at 2026-12-03 17:39:05.358628
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/vm-security.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/vm-security.xml
+Completed at 2026-12-03 17:39:05.382635
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/vt-acronyms.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/vt-acronyms.xml
+Completed at 2026-12-03 17:39:05.406257
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/vt-glossary.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/vt-glossary.xml
+Completed at 2026-12-03 17:39:05.429465
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/vt-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/vt-installation.xml
+Completed at 2026-12-03 17:39:05.452465
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/zram-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/zram-configuration.xml
+Completed at 2026-12-03 17:39:05.475396
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/zypper-immutable-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/zypper-immutable-configuration.xml
+Completed at 2026-12-03 17:39:05.501947
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/Micro-default-registries.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/Micro-default-registries.xml
+Completed at 2026-12-03 17:39:05.525308
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/Micro-upgrade-path.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/Micro-upgrade-path.xml
+Completed at 2026-12-03 17:39:05.548590
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ai-library-requirement.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ai-library-requirement.xml
+Completed at 2026-12-03 17:39:05.571466
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/deployment-raw-partitioning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/deployment-raw-partitioning.xml
+Completed at 2026-12-03 17:39:05.594082
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-cluster-restart-steps.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-cluster-restart-steps.xml
+Completed at 2026-12-03 17:39:05.616869
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-cluster-restart-warning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-cluster-restart-warning.xml
+Completed at 2026-12-03 17:39:05.639846
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-crmsh-interactive-mode.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-crmsh-interactive-mode.xml
+Completed at 2026-12-03 17:39:05.662798
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-crmsh-shell-scripts.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-crmsh-shell-scripts.xml
+Completed at 2026-12-03 17:39:05.686018
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-dlm-start.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-dlm-start.xml
+Completed at 2026-12-03 17:39:05.709458
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-dlm-stop.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-dlm-stop.xml
+Completed at 2026-12-03 17:39:05.732783
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-dlm-warning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-dlm-warning.xml
+Completed at 2026-12-03 17:39:05.755904
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-fence-agent.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-fence-agent.xml
+Completed at 2026-12-03 17:39:05.778648
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-fence-kdump.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-fence-kdump.xml
+Completed at 2026-12-03 17:39:05.801249
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-fencing-support.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-fencing-support.xml
+Completed at 2026-12-03 17:39:05.825677
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-fencing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-fencing.xml
+Completed at 2026-12-03 17:39:05.849228
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-maintenance-mode-off.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-maintenance-mode-off.xml
+Completed at 2026-12-03 17:39:05.872156
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-maintenance-mode-on.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-maintenance-mode-on.xml
+Completed at 2026-12-03 17:39:05.895556
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-maintenance-mode-warning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-maintenance-mode-warning.xml
+Completed at 2026-12-03 17:39:05.918529
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-qdevice.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-qdevice.xml
+Completed at 2026-12-03 17:39:05.941778
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-qnetd.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-qnetd.xml
+Completed at 2026-12-03 17:39:05.964675
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-quorum.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-quorum.xml
+Completed at 2026-12-03 17:39:05.987383
+

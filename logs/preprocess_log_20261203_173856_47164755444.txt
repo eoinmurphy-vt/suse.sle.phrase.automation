@@ -1,0 +1,183 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/transactional-updates.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/transactional-updates.asm.xml
+Completed at 2026-12-03 17:38:56.010073
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/ulp-livepatching.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/ulp-livepatching.asm.xml
+Completed at 2026-12-03 17:38:56.033088
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/valkey.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/valkey.asm.xml
+Completed at 2026-12-03 17:38:56.055855
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/vhostmd.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/vhostmd.asm.xml
+Completed at 2026-12-03 17:38:56.078748
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/virtualization-disk-cache.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/virtualization-disk-cache.asm.xml
+Completed at 2026-12-03 17:38:56.101709
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/virtualization-io.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/virtualization-io.asm.xml
+Completed at 2026-12-03 17:38:56.124652
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/virtualization-libvirt.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/virtualization-libvirt.asm.xml
+Completed at 2026-12-03 17:38:56.147803
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/virtualization-qemu.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/virtualization-qemu.asm.xml
+Completed at 2026-12-03 17:38:56.170849
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/virtualization-spice-removal.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/virtualization-spice-removal.asm.xml
+Completed at 2026-12-03 17:38:56.194459
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/virtualization-support.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/virtualization-support.asm.xml
+Completed at 2026-12-03 17:38:56.218077
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/virtualization.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/virtualization.asm.xml
+Completed at 2026-12-03 17:38:56.241089
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/vm-host-network-multihome-setup.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/vm-host-network-multihome-setup.asm.xml
+Completed at 2026-12-03 17:38:56.263924
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/zram.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/zram.asm.xml
+Completed at 2026-12-03 17:38:56.286908
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/zypper_immutable.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/zypper_immutable.asm.xml
+Completed at 2026-12-03 17:38:56.309999
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/common/legal.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/common/legal.xml
+Completed at 2026-12-03 17:38:56.332644
+
+⏭ Skipped (not sent for translation): source/DC-SLES-ppc-agama-based-installation/common/license_gfdl1.2.xml
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/GNOME-desktop.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/GNOME-desktop.xml
+Completed at 2026-12-03 17:38:56.377926
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/GNOME-visual-overview.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/GNOME-visual-overview.xml
+Completed at 2026-12-03 17:38:56.400606
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/RT-shielding-introduction.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/RT-shielding-introduction.xml
+Completed at 2026-12-03 17:38:56.422699
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/about-ansible-roles.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/about-ansible-roles.xml
+Completed at 2026-12-03 17:38:56.444660
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/about-firewalld.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/about-firewalld.xml
+Completed at 2026-12-03 17:38:56.468079
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/about-fqdn.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/about-fqdn.xml
+Completed at 2026-12-03 17:38:56.490819
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/about-install-sap-pattern-ansible.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/about-install-sap-pattern-ansible.xml
+Completed at 2026-12-03 17:38:56.513880
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/about-kdump.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/about-kdump.xml
+Completed at 2026-12-03 17:38:56.537608
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/about-system-tuning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/about-system-tuning.xml
+Completed at 2026-12-03 17:38:56.560756
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/active-directory-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/active-directory-about.xml
+Completed at 2026-12-03 17:38:56.584271
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-collections.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-collections.xml
+Completed at 2026-12-03 17:38:56.608181
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-aide.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-aide.xml
+Completed at 2026-12-03 17:38:56.631440
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-certificate.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-certificate.xml
+Completed at 2026-12-03 17:38:56.654811
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-cockpit.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-cockpit.xml
+Completed at 2026-12-03 17:38:56.677733
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-crypto-policies.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-crypto-policies.xml
+Completed at 2026-12-03 17:38:56.700292
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-firewalld.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-firewalld.xml
+Completed at 2026-12-03 17:38:56.723090
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-ha-cluster.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-ha-cluster.xml
+Completed at 2026-12-03 17:38:56.746804
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-journald.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-journald.xml
+Completed at 2026-12-03 17:38:56.769921
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-mssql.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-mssql.xml
+Completed at 2026-12-03 17:38:56.792673
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-podman.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-podman.xml
+Completed at 2026-12-03 17:38:56.815416
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-selinux.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-selinux.xml
+Completed at 2026-12-03 17:38:56.837975
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-ssh.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-ssh.xml
+Completed at 2026-12-03 17:38:56.861414
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-suseconnect.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-suseconnect.xml
+Completed at 2026-12-03 17:38:56.885151
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-systemd.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-systemd.xml
+Completed at 2026-12-03 17:38:56.907864
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-timesync.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ansible-role-timesync.xml
+Completed at 2026-12-03 17:38:56.930836
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/apache-tomcat-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/apache-tomcat-about.xml
+Completed at 2026-12-03 17:38:56.954390
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/cgroups-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/cgroups-about.xml
+Completed at 2026-12-03 17:38:56.977755
+

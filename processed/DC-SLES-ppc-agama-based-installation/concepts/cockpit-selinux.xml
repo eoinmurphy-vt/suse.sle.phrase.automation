@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<!-- refers to legacy doc: <add github link to legacy doc piece, if applicable> -->
+<!-- point back to this document with a similar comment added to your legacy doc piece -->
+<!-- refer to README.md for file and id naming conventions -->
+<!-- metadata is dealt with on the assembly level -->
+<topic xml:id="concept-{{ent:selnx}}"
+ role="concept" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>&selnx; mode and policy</title>
+    <meta name="maintainer" content="jsindelarova@suse.com" its:translate="no"/>
+    <abstract>
+      <para>
+        The &selnx; tool enables you to switch between &selnx; modes and view
+        current modifications of the &selnx; policy.
+      </para>
+    </abstract>
+  </info>
+  <important>
+    <title>Missing &selnx; module</title>
+    <para>
+      The &selnx; &cockpit; module is visible only if &selnx; is enabled on the system. If you
+      cannot access the module, &selnx; is probably disabled. To check
+      that &selnx; is enabled, run:
+    </para>
+    <screen>
+&prompt.user;sestatus
+    </screen>
+  </important>
+  <para>
+    On &productname;, &selnx; is in the enforcing mode by default. To temporarily
+    switch to the permissive mode, click the button with the
+    <literal>Enforcing</literal> label. Note that the change persists
+    only until the next boot. If you need to perform a persistent change of the
+    mode, edit the configuration file <filename>/etc/selinux/config</filename>.
+    <phrase os="slmicro">For details, refer to the
+    <link xlink:href="https://documentation.suse.com/en-us/sle-micro/5.5/html/SLE-Micro-all/cha-selinux-slemicro.html">Security
+    Guide</link>.</phrase>
+  </para>
+  <para>
+    The <guimenu>System modifications</guimenu> lists all modifications
+    performed on the default &selnx; policy. If you want to export the
+    modifications and reuse them on different servers, click <guimenu>View
+    automation script</guimenu>. In the new window, you can copy a shell script
+    or an Ansible configuration file that can be applied on other servers.
+  </para>
+</topic>

@@ -1,0 +1,172 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-ansible-aws.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-ansible-aws.xml
+Completed at 2026-12-03 17:39:08.023304
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-ansible-gcp.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-ansible-gcp.xml
+Completed at 2026-12-03 17:39:08.046187
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-ansible-hosts.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-ansible-hosts.xml
+Completed at 2026-12-03 17:39:08.069944
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-hana-ansible-hosts-ha.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deploy-sap-hana-ansible-hosts-ha.xml
+Completed at 2026-12-03 17:39:08.093685
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-adding-users.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-adding-users.xml
+Completed at 2026-12-03 17:39:08.116927
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-configuration-disk-ibm.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-configuration-disk-ibm.xml
+Completed at 2026-12-03 17:39:08.140197
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-jeos-firstboot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-jeos-firstboot.xml
+Completed at 2026-12-03 17:39:08.163474
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-network-image-sles.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-network-image-sles.xml
+Completed at 2026-12-03 17:39:08.186881
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-network-image.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-network-image.xml
+Completed at 2026-12-03 17:39:08.210303
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-preparing-configuration-device.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-preparing-configuration-device.xml
+Completed at 2026-12-03 17:39:08.233503
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-preparing-machine-ibm-zfcp.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-preparing-machine-ibm-zfcp.xml
+Completed at 2026-12-03 17:39:08.257112
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-preparing-machine-ibm.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-preparing-machine-ibm.xml
+Completed at 2026-12-03 17:39:08.280217
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-raw-procedure-ibmz.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-raw-procedure-ibmz.xml
+Completed at 2026-12-03 17:39:08.303563
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-raw-procedure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-raw-procedure.xml
+Completed at 2026-12-03 17:39:08.326563
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-reencryption.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-reencryption.xml
+Completed at 2026-12-03 17:39:08.349891
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-registering-system.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-registering-system.xml
+Completed at 2026-12-03 17:39:08.373545
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/deployment-selfinstall-procedure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/deployment-selfinstall-procedure.xml
+Completed at 2026-12-03 17:39:08.397056
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-creating-application.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-creating-application.xml
+Completed at 2026-12-03 17:39:08.419923
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-deploying-application.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-deploying-application.xml
+Completed at 2026-12-03 17:39:08.442665
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-installing-compose.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-installing-compose.xml
+Completed at 2026-12-03 17:39:08.465268
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-podman-docker-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/docker-compose-podman-docker-installation.xml
+Completed at 2026-12-03 17:39:08.488001
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/editing-agama-profile.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/editing-agama-profile.xml
+Completed at 2026-12-03 17:39:08.510903
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/enable-yama-lsm.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/enable-yama-lsm.xml
+Completed at 2026-12-03 17:39:08.533728
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/enabling-kdump-agama-automated-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/enabling-kdump-agama-automated-installation.xml
+Completed at 2026-12-03 17:39:08.557121
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/firewalld-adding-zones-cli.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/firewalld-adding-zones-cli.xml
+Completed at 2026-12-03 17:39:08.580244
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/fqdn-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/fqdn-troubleshooting.xml
+Completed at 2026-12-03 17:39:08.602909
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-add-client-user.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-add-client-user.xml
+Completed at 2026-12-03 17:39:08.626074
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-create-test-certificates.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-create-test-certificates.xml
+Completed at 2026-12-03 17:39:08.649456
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-deployment.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-deployment.xml
+Completed at 2026-12-03 17:39:08.671951
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-installing-server.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-installing-server.xml
+Completed at 2026-12-03 17:39:08.695047
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-start-freeradius.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-start-freeradius.xml
+Completed at 2026-12-03 17:39:08.718039
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-start-server.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-start-server.xml
+Completed at 2026-12-03 17:39:08.741088
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-test-authentication.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/freeradius-setup-server-test-authentication.xml
+Completed at 2026-12-03 17:39:08.764109
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/gnome-remote-desktop-configuring.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/gnome-remote-desktop-configuring.xml
+Completed at 2026-12-03 17:39:08.787283
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-adding-nodes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-adding-nodes.xml
+Completed at 2026-12-03 17:39:08.810069
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-debugging-cluster-configuration-changes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-debugging-cluster-configuration-changes.xml
+Completed at 2026-12-03 17:39:08.833322
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-loading-configuration-changes-from-file.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-loading-configuration-changes-from-file.xml
+Completed at 2026-12-03 17:39:08.856520
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-managing-sensitive-parameters.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-managing-sensitive-parameters.xml
+Completed at 2026-12-03 17:39:08.880072
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-testing-with-shadow-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-testing-with-shadow-configuration.xml
+Completed at 2026-12-03 17:39:08.903593
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-using-interactive-mode.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-using-interactive-mode.xml
+Completed at 2026-12-03 17:39:08.927215
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-using-shell-scripts.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-crmsh-using-shell-scripts.xml
+Completed at 2026-12-03 17:39:08.950983
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-enabling-extension.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-enabling-extension.xml
+Completed at 2026-12-03 17:39:08.974508
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-fencing-creating-resources-for-physical-device.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-fencing-creating-resources-for-physical-device.xml
+Completed at 2026-12-03 17:39:08.998127
+

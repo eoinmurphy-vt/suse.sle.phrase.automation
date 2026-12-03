@@ -1,0 +1,175 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/firewalld-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/firewalld-troubleshooting.xml
+Completed at 2026-12-03 17:39:03.004685
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/gpu-passthru-guest.xml
+Protected 4 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/gpu-passthru-guest.xml
+Completed at 2026-12-03 17:39:03.027313
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/gpu-passthru-host.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/gpu-passthru-host.xml
+Completed at 2026-12-03 17:39:03.049930
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-crmsh-help-commands.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-crmsh-help-commands.xml
+Completed at 2026-12-03 17:39:03.072416
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-crmsh-status-commands.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-crmsh-status-commands.xml
+Completed at 2026-12-03 17:39:03.094784
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-glossary.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-glossary.xml
+Completed at 2026-12-03 17:39:03.117977
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-hawk-dashboard-screen.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-hawk-dashboard-screen.xml
+Completed at 2026-12-03 17:39:03.140546
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-hawk-status-screen.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-hawk-status-screen.xml
+Completed at 2026-12-03 17:39:03.163214
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-installation-options.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-installation-options.xml
+Completed at 2026-12-03 17:39:03.185682
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-maintenance-other-workflows.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-maintenance-other-workflows.xml
+Completed at 2026-12-03 17:39:03.208860
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-overview-init-script.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-overview-init-script.xml
+Completed at 2026-12-03 17:39:03.232397
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ha-requirements.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ha-requirements.xml
+Completed at 2026-12-03 17:39:03.255741
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ignition-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ignition-configuration.xml
+Completed at 2026-12-03 17:39:03.280108
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/indetifying_os_values.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/indetifying_os_values.xml
+Completed at 2026-12-03 17:39:03.303640
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/iscsi-terminology.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/iscsi-terminology.xml
+Completed at 2026-12-03 17:39:03.327181
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/journalctl-usage.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/journalctl-usage.xml
+Completed at 2026-12-03 17:39:03.350613
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/kdump-sysconfig-options.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/kdump-sysconfig-options.xml
+Completed at 2026-12-03 17:39:03.374481
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/kvm-virtualization-basics.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/kvm-virtualization-basics.xml
+Completed at 2026-12-03 17:39:03.398124
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_configuration_gui.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_configuration_gui.xml
+Completed at 2026-12-03 17:39:03.422950
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_configuration_virsh.xml
+Protected 6 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_configuration_virsh.xml
+Completed at 2026-12-03 17:39:03.449440
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_connect.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_connect.xml
+Completed at 2026-12-03 17:39:03.474600
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_guest_installation.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_guest_installation.xml
+Completed at 2026-12-03 17:39:03.499178
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_host.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_host.xml
+Completed at 2026-12-03 17:39:03.524574
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_managing.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_managing.xml
+Completed at 2026-12-03 17:39:03.549790
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_migrating_vms.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_migrating_vms.xml
+Completed at 2026-12-03 17:39:03.573602
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_overview.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_overview.xml
+Completed at 2026-12-03 17:39:03.597273
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/libvirt_storage.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/libvirt_storage.xml
+Completed at 2026-12-03 17:39:03.623032
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/logging-interpreting-log-entries.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/logging-interpreting-log-entries.xml
+Completed at 2026-12-03 17:39:03.647712
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/logging-logrotate-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/logging-logrotate-configuration.xml
+Completed at 2026-12-03 17:39:03.671555
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/logging-logs-location.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/logging-logs-location.xml
+Completed at 2026-12-03 17:39:03.699285
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/manage-vm-on-commandline-tools.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/manage-vm-on-commandline-tools.xml
+Completed at 2026-12-03 17:39:03.725835
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-architecture.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-architecture.xml
+Completed at 2026-12-03 17:39:03.754840
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-desktop.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-desktop.xml
+Completed at 2026-12-03 17:39:03.778810
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-ha.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-ha.xml
+Completed at 2026-12-03 17:39:03.802407
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-kernel-storage.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-kernel-storage.xml
+Completed at 2026-12-03 17:39:03.825735
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-networking.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-networking.xml
+Completed at 2026-12-03 17:39:03.848604
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-sap.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-sap.xml
+Completed at 2026-12-03 17:39:03.872406
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-summary.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-summary.xml
+Completed at 2026-12-03 17:39:03.896088
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-virtualization.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/migration-guide-sle16-virtualization.xml
+Completed at 2026-12-03 17:39:03.920190
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/network-interface-predictable-naming-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/network-interface-predictable-naming-troubleshooting.xml
+Completed at 2026-12-03 17:39:03.943674
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/networking-nmcli.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/networking-nmcli.xml
+Completed at 2026-12-03 17:39:03.968129
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/networkmanager-nm-enabledisable.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/networkmanager-nm-enabledisable.xml
+Completed at 2026-12-03 17:39:03.992121
+

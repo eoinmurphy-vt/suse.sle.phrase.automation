@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This file originates from the project https://github.com/openSUSE/doc-kit -->
+<!-- This file can be edited downstream. -->
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<!-- refers to legacy doc: <add github link to legacy doc piece, if applicable> -->
+<!-- point back to this document with a similar comment added to your legacy doc piece -->
+<!-- refer to README.md for file and id naming conventions -->
+<!-- metadata is dealt with on the assembly level -->
+<topic xml:id="kernel-boot-parameters-modify-permanent"
+ role="task" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>Permanently modifying kernel boot parameters</title>
+    <!-- can be changed via merge
+      in the assembly -->
+    <!-- add author's e-mail -->
+    <meta name="maintainer" content="ssarkar@suse.com" its:translate="no"/>
+    <abstract>
+      <!-- can be changed via merge in the assembly -->
+      <para>
+        To change kernel boot parameters persistently for all subsequent boot processes, use the
+        <command>update-bootloader</command> command as <literal>root</literal> or a user with
+        equivalent administrative privileges.
+      </para>
+    </abstract>
+  </info>
+  <variablelist>
+    <title>update-bootloader options used in this task</title>
+    <varlistentry>
+      <term><option>--get-option <replaceable>PARAMETER</replaceable></option></term>
+      <listitem>
+        <para>
+          Prints the current value of a parameter, if set.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--add-option <replaceable>PARAMETER</replaceable>=<replaceable>VALUE</replaceable></option></term>
+      <listitem>
+        <para>
+          Adds a parameter, or replaces its value if it is already set.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--del-option <replaceable>PARAMETER</replaceable></option></term>
+      <listitem>
+        <para>
+          Removes a parameter.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--config</option></term>
+      <listitem>
+        <para>
+          Applies pending changes to the boot loader configuration.
+        </para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+  <tip>
+    <title>Test before making a change permanent</title>
+    <para>
+      On a production system, test the parameter temporarily first, as described in
+      <xref linkend="kernel-boot-parameters-modify-temporary"/>. Confirm it has the effect you
+      expect before committing to a change that applies to every subsequent boot.
+    </para>
+  </tip>
+  <example>
+    <title>Permanently modify kernel boot parameters using update-bootloader</title>
+    <para>
+      As an example of modifying kernel boot parameters permanently, we disable the splash screen
+      that appears during boot.
+    </para>
+    <warning>
+      <para>
+        Before modifying kernel boot parameters, create a copy of the existing stable &grub;
+        configuration (<filename>/etc/default/grub</filename>) somewhere outside of your system.
+        If the boot loader gets corrupted, or you face problems after booting, your system might
+        fail to start. The backup lets you compare and restore the last known working
+        configuration.
+      </para>
+    </warning>
+    <procedure>
+      <step>
+        <para>
+          Log in as root, or switch to a user with equivalent administrative privileges.
+        </para>
+      </step>
+      <step>
+        <para>
+          Check whether the parameter you want to change is already set:
+        </para>
+<screen>&prompt.root;<command>update-bootloader --get-option splash</command></screen>
+        <para>
+          The command prints the currently configured value, for example
+          <literal>splash=silent</literal>.
+        </para>
+      </step>
+      <step>
+        <para>
+          Remove the parameter from the default boot options:
+        </para>
+<screen>&prompt.root;<command>update-bootloader --del-option splash</command></screen>
+        <para>
+          To add or change a parameter instead of removing one, use
+          <command>update-bootloader --add-option <replaceable>PARAMETER</replaceable>=<replaceable>VALUE</replaceable></command>.
+          Setting an already-present parameter again replaces its value rather than adding a
+          duplicate entry.
+        </para>
+      </step>
+      <step>
+        <para>
+          Apply the change to the boot loader configuration:
+        </para>
+<screen>&prompt.root;<command>update-bootloader --config</command></screen>
+      </step>
+      <step>
+        <para>
+          Reboot to confirm the splash screen no longer appears.
+        </para>
+      </step>
+    </procedure>
+    <para>
+      After executing the procedure and rebooting the system, we do not observe any splash screen
+      for all subsequent boot processes.
+    </para>
+    <note>
+      <title>Editing the &grub; configuration file directly</title>
+      <para>
+        <command>update-bootloader</command> works consistently across the boot loaders &suse;
+        supports, including &grub; and the <literal>systemd-boot</literal> preview. If you prefer
+        to edit <filename>/etc/default/grub</filename> directly instead, see
+        <xref linkend="kernel-boot-parameters-modification-types"/> for the variables to modify and
+        the command required to apply the change.
+      </para>
+    </note>
+  </example>
+</topic>

@@ -1,0 +1,165 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-cloud-init.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-cloud-init.xml
+Completed at 2026-12-03 17:39:11.008621
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-combustion.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-combustion.xml
+Completed at 2026-12-03 17:39:11.032546
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-jeos-firstboot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-jeos-firstboot.xml
+Completed at 2026-12-03 17:39:11.056072
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-post-deployment.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/minimal-vm-post-deployment.xml
+Completed at 2026-12-03 17:39:11.079676
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/network-interface-predictable-naming-disable.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/network-interface-predictable-naming-disable.xml
+Completed at 2026-12-03 17:39:11.102980
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/network-interface-predictable-naming-enable.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/network-interface-predictable-naming-enable.xml
+Completed at 2026-12-03 17:39:11.126005
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-conf-nwbehavior.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-conf-nwbehavior.xml
+Completed at 2026-12-03 17:39:11.149060
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-configure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-configure.xml
+Completed at 2026-12-03 17:39:11.172832
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-install.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-install.xml
+Completed at 2026-12-03 17:39:11.195509
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-logging.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-logging.xml
+Completed at 2026-12-03 17:39:11.219905
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-start.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-start.xml
+Completed at 2026-12-03 17:39:11.243275
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/networkmanager-nmcli-troubleshoot.xml
+Completed at 2026-12-03 17:39:11.267064
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ntp-configure-configuration-file.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ntp-configure-configuration-file.xml
+Completed at 2026-12-03 17:39:11.293163
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ntp-configure-nts.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ntp-configure-nts.xml
+Completed at 2026-12-03 17:39:11.321907
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/openscap-infrastructure-preparing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/openscap-infrastructure-preparing.xml
+Completed at 2026-12-03 17:39:11.348279
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/openscap-packages-installing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/openscap-packages-installing.xml
+Completed at 2026-12-03 17:39:11.374258
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/openscap-system-remediating.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/openscap-system-remediating.xml
+Completed at 2026-12-03 17:39:11.398192
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/openscap-system-scanning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/openscap-system-scanning.xml
+Completed at 2026-12-03 17:39:11.421817
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/opensm-configuring.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/opensm-configuring.xml
+Completed at 2026-12-03 17:39:11.447559
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pam-associating-with-account.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pam-associating-with-account.xml
+Completed at 2026-12-03 17:39:11.473271
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pam-config-tool.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pam-config-tool.xml
+Completed at 2026-12-03 17:39:11.498085
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pam-configuring-to-use-u2f.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pam-configuring-to-use-u2f.xml
+Completed at 2026-12-03 17:39:11.522345
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pam-manual-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pam-manual-configuration.xml
+Completed at 2026-12-03 17:39:11.546436
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pam-sshd-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pam-sshd-configuration.xml
+Completed at 2026-12-03 17:39:11.582236
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pam-update-configs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pam-update-configs.xml
+Completed at 2026-12-03 17:39:11.605678
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pcp-checking-metrics.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pcp-checking-metrics.xml
+Completed at 2026-12-03 17:39:11.632983
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pcp-installing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pcp-installing.xml
+Completed at 2026-12-03 17:39:11.657784
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pcp-listing-metrics.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pcp-listing-metrics.xml
+Completed at 2026-12-03 17:39:11.681906
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pcp-recording-metrics.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pcp-recording-metrics.xml
+Completed at 2026-12-03 17:39:11.705993
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pf-bb-config-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pf-bb-config-installation.xml
+Completed at 2026-12-03 17:39:11.732743
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/pf-bb-config-vfio.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/pf-bb-config-vfio.xml
+Completed at 2026-12-03 17:39:11.756622
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-checkpoint.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-checkpoint.xml
+Completed at 2026-12-03 17:39:11.779865
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-creating-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-creating-pods.xml
+Completed at 2026-12-03 17:39:11.802621
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-deleting-containers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-deleting-containers.xml
+Completed at 2026-12-03 17:39:11.825810
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-getting-images.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-getting-images.xml
+Completed at 2026-12-03 17:39:11.849016
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-installation.xml
+Completed at 2026-12-03 17:39:11.871557
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-listing-containers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-listing-containers.xml
+Completed at 2026-12-03 17:39:11.893804
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-listing-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-listing-pods.xml
+Completed at 2026-12-03 17:39:11.916745
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-managing-containers-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-managing-containers-pods.xml
+Completed at 2026-12-03 17:39:11.939213
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-monitoring-processes-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-monitoring-processes-pods.xml
+Completed at 2026-12-03 17:39:11.961979
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-removing-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-removing-pods.xml
+Completed at 2026-12-03 17:39:11.984291
+

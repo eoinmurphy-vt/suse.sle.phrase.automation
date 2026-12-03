@@ -1,0 +1,171 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/journactl-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/journactl-about.xml
+Completed at 2026-12-03 17:38:58.021968
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/journal-about-journald.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/journal-about-journald.xml
+Completed at 2026-12-03 17:38:58.045178
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/journal-structure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/journal-structure.xml
+Completed at 2026-12-03 17:38:58.068134
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/kernel-boot-parameters-modify-difference-linuxrc-parameters.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/kernel-boot-parameters-modify-difference-linuxrc-parameters.xml
+Completed at 2026-12-03 17:38:58.091547
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/kernel-boot-parameters-modify-introduction.xml
+Protected 3 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/kernel-boot-parameters-modify-introduction.xml
+Completed at 2026-12-03 17:38:58.114809
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/kexec-kdump-fundamentals.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/kexec-kdump-fundamentals.xml
+Completed at 2026-12-03 17:38:58.138153
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/kexec-reboot-basics.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/kexec-reboot-basics.xml
+Completed at 2026-12-03 17:38:58.161118
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/keylime-payload.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/keylime-payload.xml
+Completed at 2026-12-03 17:38:58.184359
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/keylime.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/keylime.xml
+Completed at 2026-12-03 17:38:58.207463
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/klp-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/klp-intro.xml
+Completed at 2026-12-03 17:38:58.231241
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/klp-patches.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/klp-patches.xml
+Completed at 2026-12-03 17:38:58.254505
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/logging-journald-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/logging-journald-about.xml
+Completed at 2026-12-03 17:38:58.277815
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/memory-hotplugging-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/memory-hotplugging-about.xml
+Completed at 2026-12-03 17:38:58.301448
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-base-system.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-base-system.xml
+Completed at 2026-12-03 17:38:58.325036
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-installation.xml
+Completed at 2026-12-03 17:38:58.347832
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-migration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-migration.xml
+Completed at 2026-12-03 17:38:58.370644
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-security.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-security.xml
+Completed at 2026-12-03 17:38:58.394221
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-system-management.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-system-management.xml
+Completed at 2026-12-03 17:38:58.417448
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-version.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/migration-guide-sle16-version.xml
+Completed at 2026-12-03 17:38:58.440727
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/minimal-vm-get.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/minimal-vm-get.xml
+Completed at 2026-12-03 17:38:58.464002
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/minimal-vm-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/minimal-vm-intro.xml
+Completed at 2026-12-03 17:38:58.488673
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/minimal-vm-vs-sles.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/minimal-vm-vs-sles.xml
+Completed at 2026-12-03 17:38:58.512436
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/network-interface-predictable-naming.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/network-interface-predictable-naming.xml
+Completed at 2026-12-03 17:38:58.536047
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/networkmanager-nmcli-concept.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/networkmanager-nmcli-concept.xml
+Completed at 2026-12-03 17:38:58.559563
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ntp-manage-with-chronyc.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ntp-manage-with-chronyc.xml
+Completed at 2026-12-03 17:38:58.582791
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ntp-time-synchronization.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ntp-time-synchronization.xml
+Completed at 2026-12-03 17:38:58.606918
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/openscap-scap-overview.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/openscap-scap-overview.xml
+Completed at 2026-12-03 17:38:58.630547
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/opensm.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/opensm.xml
+Completed at 2026-12-03 17:38:58.654007
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-ansible.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-ansible.xml
+Completed at 2026-12-03 17:38:58.677497
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-apache.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-apache.xml
+Completed at 2026-12-03 17:38:58.700860
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-cockpit.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-cockpit.xml
+Completed at 2026-12-03 17:38:58.724335
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-containers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-containers.xml
+Completed at 2026-12-03 17:38:58.747800
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-desktop-components.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-desktop-components.xml
+Completed at 2026-12-03 17:38:58.771144
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-go.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-go.xml
+Completed at 2026-12-03 17:38:58.794456
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-ha.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-ha.xml
+Completed at 2026-12-03 17:38:58.817892
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-java.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-java.xml
+Completed at 2026-12-03 17:38:58.841237
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-libpng.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-libpng.xml
+Completed at 2026-12-03 17:38:58.864239
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-man.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-man.xml
+Completed at 2026-12-03 17:38:58.887506
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-mariadb.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-mariadb.xml
+Completed at 2026-12-03 17:38:58.910459
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-nodejs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-nodejs.xml
+Completed at 2026-12-03 17:38:58.932979
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-nut.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-nut.xml
+Completed at 2026-12-03 17:38:58.955834
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-perl.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-perl.xml
+Completed at 2026-12-03 17:38:58.979019
+

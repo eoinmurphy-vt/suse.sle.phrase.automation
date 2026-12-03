@@ -1,0 +1,171 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ntp-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ntp-troubleshooting.xml
+Completed at 2026-12-03 17:39:02.020242
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/openscap-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/openscap-intro.xml
+Completed at 2026-12-03 17:39:02.042924
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/openscap-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/openscap-more-info.xml
+Completed at 2026-12-03 17:39:02.065636
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/openscap-whats-next.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/openscap-whats-next.xml
+Completed at 2026-12-03 17:39:02.089202
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/opensm-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/opensm-more-info.xml
+Completed at 2026-12-03 17:39:02.112403
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/pcp-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/pcp-more-info.xml
+Completed at 2026-12-03 17:39:02.135922
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/rmt-installing-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/rmt-installing-intro.xml
+Completed at 2026-12-03 17:39:02.158811
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/rmt-installing-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/rmt-installing-more-info.xml
+Completed at 2026-12-03 17:39:02.181881
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/rmt-mirroring-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/rmt-mirroring-intro.xml
+Completed at 2026-12-03 17:39:02.204934
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/rmt-mirroring-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/rmt-mirroring-more-info.xml
+Completed at 2026-12-03 17:39:02.228109
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/rt-hardware-testing-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/rt-hardware-testing-more-info.xml
+Completed at 2026-12-03 17:39:02.251357
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/rt-hardware-testing-next-steps.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/rt-hardware-testing-next-steps.xml
+Completed at 2026-12-03 17:39:02.274852
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/rt-io-cpu-tuning-more-info.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/rt-io-cpu-tuning-more-info.xml
+Completed at 2026-12-03 17:39:02.298145
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/sap-config-next-steps.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/sap-config-next-steps.xml
+Completed at 2026-12-03 17:39:02.321592
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/saptune-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/saptune-about.xml
+Completed at 2026-12-03 17:39:02.345180
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/sle16-upgrade-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/sle16-upgrade-more-info.xml
+Completed at 2026-12-03 17:39:02.368754
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/sles-sap-about-more-info.xml
+Protected 3 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/sles-sap-about-more-info.xml
+Completed at 2026-12-03 17:39:02.391959
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/snapper-basic-concepts-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/snapper-basic-concepts-more-info.xml
+Completed at 2026-12-03 17:39:02.415529
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/supportconfig-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/supportconfig-more-info.xml
+Completed at 2026-12-03 17:39:02.438752
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/systemd-more-information.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/systemd-more-information.xml
+Completed at 2026-12-03 17:39:02.462418
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/systemd-timers-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/systemd-timers-more-info.xml
+Completed at 2026-12-03 17:39:02.485779
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ulp-create-patch.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ulp-create-patch.xml
+Completed at 2026-12-03 17:39:02.509309
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/virtualization-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/virtualization-more-info.xml
+Completed at 2026-12-03 17:39:02.532835
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/RT-shielding-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/RT-shielding-troubleshooting.xml
+Completed at 2026-12-03 17:39:02.556306
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/agama-advanced-storage-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/agama-advanced-storage-configuration.xml
+Completed at 2026-12-03 17:39:02.580681
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/agama-boot-options.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/agama-boot-options.xml
+Completed at 2026-12-03 17:39:02.604839
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/agama-cli-reference.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/agama-cli-reference.xml
+Completed at 2026-12-03 17:39:02.628960
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/agama-installation-profile-details.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/agama-installation-profile-details.xml
+Completed at 2026-12-03 17:39:02.655243
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/agama-urls.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/agama-urls.xml
+Completed at 2026-12-03 17:39:02.679354
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ansible-support-coverage-new.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ansible-support-coverage-new.xml
+Completed at 2026-12-03 17:39:02.703286
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/ansible-support-coverage.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/ansible-support-coverage.xml
+Completed at 2026-12-03 17:39:02.726050
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/autoyast-agama-compatibility-reference.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/autoyast-agama-compatibility-reference.xml
+Completed at 2026-12-03 17:39:02.750861
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/cgroup-IO.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/cgroup-IO.xml
+Completed at 2026-12-03 17:39:02.773842
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/cockpit-logs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/cockpit-logs.xml
+Completed at 2026-12-03 17:39:02.796711
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/combustion-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/combustion-configuration.xml
+Completed at 2026-12-03 17:39:02.819889
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/configure-fqdn.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/configure-fqdn.xml
+Completed at 2026-12-03 17:39:02.842904
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/cpu-check-temperature-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/cpu-check-temperature-troubleshoot.xml
+Completed at 2026-12-03 17:39:02.866573
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/deployment-manual-product-selection.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/deployment-manual-product-selection.xml
+Completed at 2026-12-03 17:39:02.890081
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/docker-compose-management.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/docker-compose-management.xml
+Completed at 2026-12-03 17:39:02.913177
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/docker-compose-yaml-reference.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/docker-compose-yaml-reference.xml
+Completed at 2026-12-03 17:39:02.936057
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/enable-systemd-services.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/enable-systemd-services.xml
+Completed at 2026-12-03 17:39:02.958668
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/references/firewalld-commands.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/references/firewalld-commands.xml
+Completed at 2026-12-03 17:39:02.981744
+

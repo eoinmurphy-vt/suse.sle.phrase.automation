@@ -1,0 +1,15 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/GNOME-getting-started.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/GNOME-getting-started.asm.xml
+Completed at 2026-12-03 17:38:53.931528
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/NVIDIA-Jetson.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/NVIDIA-Jetson.asm.xml
+Completed at 2026-12-03 17:38:53.956294
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/RT-shielding-resources.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/RT-shielding-resources.asm.xml
+Completed at 2026-12-03 17:38:53.979477
+

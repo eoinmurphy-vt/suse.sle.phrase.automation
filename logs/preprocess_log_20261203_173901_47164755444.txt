@@ -1,0 +1,178 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/what-is-systemd.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/what-is-systemd.xml
+Completed at 2026-12-03 17:39:01.005199
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/zram-swap-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/zram-swap-about.xml
+Completed at 2026-12-03 17:39:01.028642
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/zypper-immutable-modifying-system.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/zypper-immutable-modifying-system.xml
+Completed at 2026-12-03 17:39:01.052210
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/zypper-immutable-search.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/zypper-immutable-search.xml
+Completed at 2026-12-03 17:39:01.075765
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/GNOME-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/GNOME-more-info.xml
+Completed at 2026-12-03 17:39:01.099299
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ansible-sap-more-info.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ansible-sap-more-info.xml
+Completed at 2026-12-03 17:39:01.123071
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cockpit-containers-plugin.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cockpit-containers-plugin.xml
+Completed at 2026-12-03 17:39:01.146747
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cockpit-managing-filesystem.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cockpit-managing-filesystem.xml
+Completed at 2026-12-03 17:39:01.170122
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cockpit-managing-services.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cockpit-managing-services.xml
+Completed at 2026-12-03 17:39:01.193561
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cockpit-networking-plugin.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cockpit-networking-plugin.xml
+Completed at 2026-12-03 17:39:01.216874
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cockpit-storage-plugin.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cockpit-storage-plugin.xml
+Completed at 2026-12-03 17:39:01.241020
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cockpit-user-management.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cockpit-user-management.xml
+Completed at 2026-12-03 17:39:01.264466
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cockpit-virtual-machines-plugin.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cockpit-virtual-machines-plugin.xml
+Completed at 2026-12-03 17:39:01.287757
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/cpu-check-temperature-more-info.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/cpu-check-temperature-more-info.xml
+Completed at 2026-12-03 17:39:01.311289
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/firewalld-managing-zones.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/firewalld-managing-zones.xml
+Completed at 2026-12-03 17:39:01.335017
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/firewalld-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/firewalld-more-info.xml
+Completed at 2026-12-03 17:39:01.358418
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/gnome-remote-desktop-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/gnome-remote-desktop-more-info.xml
+Completed at 2026-12-03 17:39:01.382157
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/gnome-remote-desktop.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/gnome-remote-desktop.xml
+Completed at 2026-12-03 17:39:01.406225
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-installing-cluster-next-steps.xml
+Protected 5 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-installing-cluster-next-steps.xml
+Completed at 2026-12-03 17:39:01.429653
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-installing-cluster-overview.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-installing-cluster-overview.xml
+Completed at 2026-12-03 17:39:01.453556
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-maintenance-disabling-maintenance-mode.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-maintenance-disabling-maintenance-mode.xml
+Completed at 2026-12-03 17:39:01.477203
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-maintenance-enabling-maintenance-mode.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-maintenance-enabling-maintenance-mode.xml
+Completed at 2026-12-03 17:39:01.500774
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-maintenance-performing-the-tasks.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-maintenance-performing-the-tasks.xml
+Completed at 2026-12-03 17:39:01.524625
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-more-information.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-more-information.xml
+Completed at 2026-12-03 17:39:01.548212
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-resources-applying-multiple-changes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-resources-applying-multiple-changes.xml
+Completed at 2026-12-03 17:39:01.571859
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-resources-next-steps.xml
+Protected 4 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-resources-next-steps.xml
+Completed at 2026-12-03 17:39:01.594868
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-setting-up-first-node.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-setting-up-first-node.xml
+Completed at 2026-12-03 17:39:01.620206
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ha-testing-the-cluster-basic.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ha-testing-the-cluster-basic.xml
+Completed at 2026-12-03 17:39:01.643857
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/info-iscsi.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/info-iscsi.xml
+Completed at 2026-12-03 17:39:01.667092
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/kernel-boot-parameters-modify-more-info.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/kernel-boot-parameters-modify-more-info.xml
+Completed at 2026-12-03 17:39:01.693910
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/kexec-kdump-further-reading.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/kexec-kdump-further-reading.xml
+Completed at 2026-12-03 17:39:01.724306
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/kexec-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/kexec-more-info.xml
+Completed at 2026-12-03 17:39:01.750204
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/keylime-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/keylime-more-info.xml
+Completed at 2026-12-03 17:39:01.775314
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/logging-managing-system-logfiles-more-info.xml
+Protected 4 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/logging-managing-system-logfiles-more-info.xml
+Completed at 2026-12-03 17:39:01.801660
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/lsm-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/lsm-more-info.xml
+Completed at 2026-12-03 17:39:01.825389
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/migration-guide-sle16-more-info.xml
+Protected 3 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/migration-guide-sle16-more-info.xml
+Completed at 2026-12-03 17:39:01.850137
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/more-info-automated-installation-agama.xml
+Protected 3 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/more-info-automated-installation-agama.xml
+Completed at 2026-12-03 17:39:01.874441
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/more-info-autoyast-agama.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/more-info-autoyast-agama.xml
+Completed at 2026-12-03 17:39:01.899188
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/more-info-fqdn.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/more-info-fqdn.xml
+Completed at 2026-12-03 17:39:01.923258
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/more-info-kdump.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/more-info-kdump.xml
+Completed at 2026-12-03 17:39:01.947217
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/network-interface-predictable-naming-more-info.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/network-interface-predictable-naming-more-info.xml
+Completed at 2026-12-03 17:39:01.972772
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/glues/ntp-more-info.xml
+Protected 4 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/glues/ntp-more-info.xml
+Completed at 2026-12-03 17:39:01.996591
+

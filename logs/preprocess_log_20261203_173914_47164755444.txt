@@ -1,0 +1,166 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/supportconfig-creating-archive.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/supportconfig-creating-archive.xml
+Completed at 2026-12-03 17:39:14.008466
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/supportconfig-submitting-archive.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/supportconfig-submitting-archive.xml
+Completed at 2026-12-03 17:39:14.031399
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-coredump-create-analyze.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-coredump-create-analyze.xml
+Completed at 2026-12-03 17:39:14.054208
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-create-service.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-create-service.xml
+Completed at 2026-12-03 17:39:14.077209
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-journald-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-journald-troubleshooting.xml
+Completed at 2026-12-03 17:39:14.100079
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-mailto.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-mailto.xml
+Completed at 2026-12-03 17:39:14.123232
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-manage-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-manage-troubleshoot.xml
+Completed at 2026-12-03 17:39:14.146116
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-create.xml
+Protected 4 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-create.xml
+Completed at 2026-12-03 17:39:14.168995
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-migrate-from-cron.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-migrate-from-cron.xml
+Completed at 2026-12-03 17:39:14.191364
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-test-cal-entries.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-test-cal-entries.xml
+Completed at 2026-12-03 17:39:14.213523
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-troubleshoot.xml
+Completed at 2026-12-03 17:39:14.236626
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-user.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-timer-user.xml
+Completed at 2026-12-03 17:39:14.260249
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd-troubleshooting.xml
+Completed at 2026-12-03 17:39:14.283325
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/systemd.sysv-convert.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/systemd.sysv-convert.xml
+Completed at 2026-12-03 17:39:14.306556
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-automatic-updates.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-automatic-updates.xml
+Completed at 2026-12-03 17:39:14.329826
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-cleanup.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-cleanup.xml
+Completed at 2026-12-03 17:39:14.353083
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-no-reboot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-no-reboot.xml
+Completed at 2026-12-03 17:39:14.376428
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-rollback.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/transactional-update-rollback.xml
+Completed at 2026-12-03 17:39:14.399462
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/troubleshoot-kdump.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/troubleshoot-kdump.xml
+Completed at 2026-12-03 17:39:14.422837
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/troubleshooting-iscsi.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/troubleshooting-iscsi.xml
+Completed at 2026-12-03 17:39:14.446041
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ulp-deploying-patch.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ulp-deploying-patch.xml
+Completed at 2026-12-03 17:39:14.468768
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ulp-packing-patch.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ulp-packing-patch.xml
+Completed at 2026-12-03 17:39:14.491635
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ulp-patch-library.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ulp-patch-library.xml
+Completed at 2026-12-03 17:39:14.514112
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ulp-test-patch.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ulp-test-patch.xml
+Completed at 2026-12-03 17:39:14.536243
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/using-autoyast-profiles-with-agama.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/using-autoyast-profiles-with-agama.xml
+Completed at 2026-12-03 17:39:14.558718
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/valkey-install.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/valkey-install.xml
+Completed at 2026-12-03 17:39:14.581218
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/valkey-migrate.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/valkey-migrate.xml
+Completed at 2026-12-03 17:39:14.603894
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/vhostmd_installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/vhostmd_installation.xml
+Completed at 2026-12-03 17:39:14.626578
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/vhostmd_providing_information.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/vhostmd_providing_information.xml
+Completed at 2026-12-03 17:39:14.648889
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/virtual-disk-cache-mode-configure-using-virsh.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/virtual-disk-cache-mode-configure-using-virsh.xml
+Completed at 2026-12-03 17:39:14.671222
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/virtual-disk-cache-mode-configure-using-vmm.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/virtual-disk-cache-mode-configure-using-vmm.xml
+Completed at 2026-12-03 17:39:14.693725
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/vm-host-network-default-behaviour.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/vm-host-network-default-behaviour.xml
+Completed at 2026-12-03 17:39:14.716917
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/vm-host-network-multihome.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/vm-host-network-multihome.xml
+Completed at 2026-12-03 17:39:14.739851
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/vm-host-setup.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/vm-host-setup.xml
+Completed at 2026-12-03 17:39:14.762538
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/vm-network-setup.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/vm-network-setup.xml
+Completed at 2026-12-03 17:39:14.785107
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/workflow-iscsi.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/workflow-iscsi.xml
+Completed at 2026-12-03 17:39:14.807336
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/yama-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/yama-troubleshooting.xml
+Completed at 2026-12-03 17:39:14.829588
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/zram-creating-systemd-unit.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/zram-creating-systemd-unit.xml
+Completed at 2026-12-03 17:39:14.855088
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/zram-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/zram-installation.xml
+Completed at 2026-12-03 17:39:14.877495
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/zram-setup-procedure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/zram-setup-procedure.xml
+Completed at 2026-12-03 17:39:14.899558
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/zypper-immutable-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/zypper-immutable-installation.xml
+Completed at 2026-12-03 17:39:14.922784
+

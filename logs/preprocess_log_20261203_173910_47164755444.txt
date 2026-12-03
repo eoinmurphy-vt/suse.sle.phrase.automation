@@ -1,0 +1,172 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-diskbased-to-diskless.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-diskbased-to-diskless.xml
+Completed at 2026-12-03 17:39:10.005009
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-diskless-to-diskbased.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-diskless-to-diskbased.xml
+Completed at 2026-12-03 17:39:10.028750
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-timeout-settings.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-timeout-settings.xml
+Completed at 2026-12-03 17:39:10.052681
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-watchdog-device.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-changing-watchdog-device.xml
+Completed at 2026-12-03 17:39:10.076497
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-checking-communication.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-checking-communication.xml
+Completed at 2026-12-03 17:39:10.100954
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-checking-fixing-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-checking-fixing-configuration.xml
+Completed at 2026-12-03 17:39:10.124745
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-removing-all-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-removing-all-configuration.xml
+Completed at 2026-12-03 17:39:10.148592
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-removing-device.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-removing-device.xml
+Completed at 2026-12-03 17:39:10.172543
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-replacing-existing-device-with-new-device.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-replacing-existing-device-with-new-device.xml
+Completed at 2026-12-03 17:39:10.196759
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-setting-up-diskbased.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-setting-up-diskbased.xml
+Completed at 2026-12-03 17:39:10.220522
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-setting-up-diskless.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-setting-up-diskless.xml
+Completed at 2026-12-03 17:39:10.244322
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-setting-up-watchdog.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-sbd-setting-up-watchdog.xml
+Completed at 2026-12-03 17:39:10.267907
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-testing-cluster-failures.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-testing-cluster-failures.xml
+Completed at 2026-12-03 17:39:10.291140
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-testing-resource-failover.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-testing-resource-failover.xml
+Completed at 2026-12-03 17:39:10.314551
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-upgrade-resolving-cluster-issues.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-upgrade-resolving-cluster-issues.xml
+Completed at 2026-12-03 17:39:10.337954
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/ha-upgrade-running-pre-upgrade-check.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/ha-upgrade-running-pre-upgrade-check.xml
+Completed at 2026-12-03 17:39:10.361447
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/initiating-agama-automated-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/initiating-agama-automated-installation.xml
+Completed at 2026-12-03 17:39:10.384964
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/install-ansible-role.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/install-ansible-role.xml
+Completed at 2026-12-03 17:39:10.408630
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/install-configure-iscsi-initiator.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/install-configure-iscsi-initiator.xml
+Completed at 2026-12-03 17:39:10.431700
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/install-configure-iscsi-target.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/install-configure-iscsi-target.xml
+Completed at 2026-12-03 17:39:10.454584
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/journald-configure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/journald-configure.xml
+Completed at 2026-12-03 17:39:10.477690
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/journald-filter-journals.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/journald-filter-journals.xml
+Completed at 2026-12-03 17:39:10.500466
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kdump-analyze-vmcore.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kdump-analyze-vmcore.xml
+Completed at 2026-12-03 17:39:10.523333
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kdump-crashkernel-memory-sizing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kdump-crashkernel-memory-sizing.xml
+Completed at 2026-12-03 17:39:10.546387
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kdump-enable-and-configure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kdump-enable-and-configure.xml
+Completed at 2026-12-03 17:39:10.569434
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kdump-remote-dump-storage.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kdump-remote-dump-storage.xml
+Completed at 2026-12-03 17:39:10.592218
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kdump-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kdump-troubleshoot.xml
+Completed at 2026-12-03 17:39:10.614877
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kdump-verify-capture.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kdump-verify-capture.xml
+Completed at 2026-12-03 17:39:10.638619
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kernel-boot-parameters-modify-permanent.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kernel-boot-parameters-modify-permanent.xml
+Completed at 2026-12-03 17:39:10.662014
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kernel-boot-parameters-modify-temporary.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kernel-boot-parameters-modify-temporary.xml
+Completed at 2026-12-03 17:39:10.685048
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kernel-boot-parameters-modify-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kernel-boot-parameters-modify-troubleshoot.xml
+Completed at 2026-12-03 17:39:10.707829
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/kexec-fast-reboot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/kexec-fast-reboot.xml
+Completed at 2026-12-03 17:39:10.730723
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/keylime-enable-ima-tracking.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/keylime-enable-ima-tracking.xml
+Completed at 2026-12-03 17:39:10.753653
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/keylime-install-agent.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/keylime-install-agent.xml
+Completed at 2026-12-03 17:39:10.776561
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/keylime-register-agent.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/keylime-register-agent.xml
+Completed at 2026-12-03 17:39:10.799121
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/keylime-run-with-podman.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/keylime-run-with-podman.xml
+Completed at 2026-12-03 17:39:10.821680
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/klp-activate-cli.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/klp-activate-cli.xml
+Completed at 2026-12-03 17:39:10.844235
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/klp-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/klp-troubleshoot.xml
+Completed at 2026-12-03 17:39:10.867787
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/logging-logrotate.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/logging-logrotate.xml
+Completed at 2026-12-03 17:39:10.891208
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/logging-viewing-logs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/logging-viewing-logs.xml
+Completed at 2026-12-03 17:39:10.914638
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/memory-hotplugging-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/memory-hotplugging-configuration.xml
+Completed at 2026-12-03 17:39:10.937978
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/memory-hotplugging-inserting-module.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/memory-hotplugging-inserting-module.xml
+Completed at 2026-12-03 17:39:10.961163
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/memory-hotplugging-removing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/memory-hotplugging-removing.xml
+Completed at 2026-12-03 17:39:10.984432
+

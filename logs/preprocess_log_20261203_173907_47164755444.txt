@@ -1,0 +1,173 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-block-volumes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-block-volumes.xml
+Completed at 2026-12-03 17:39:07.018895
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-groups.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-groups.xml
+Completed at 2026-12-03 17:39:07.041740
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-logical-volumes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-logical-volumes.xml
+Completed at 2026-12-03 17:39:07.064773
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-pods.xml
+Completed at 2026-12-03 17:39:07.087731
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-raids.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-raids.xml
+Completed at 2026-12-03 17:39:07.110768
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-timers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-timers.xml
+Completed at 2026-12-03 17:39:07.133796
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-users.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-users.xml
+Completed at 2026-12-03 17:39:07.157551
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-virtual-machines.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-virtual-machines.xml
+Completed at 2026-12-03 17:39:07.181113
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-volume-groups.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-creating-volume-groups.xml
+Completed at 2026-12-03 17:39:07.204523
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-formatting-filesystem.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-formatting-filesystem.xml
+Completed at 2026-12-03 17:39:07.227262
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-getting-container-images.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-getting-container-images.xml
+Completed at 2026-12-03 17:39:07.250139
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-installation.xml
+Completed at 2026-12-03 17:39:07.273588
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-installing-virtual-machines.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-installing-virtual-machines.xml
+Completed at 2026-12-03 17:39:07.297108
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-loginwithouthome.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-loginwithouthome.xml
+Completed at 2026-12-03 17:39:07.320170
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-manage-subscriptions.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-manage-subscriptions.xml
+Completed at 2026-12-03 17:39:07.342821
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-bonds.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-bonds.xml
+Completed at 2026-12-03 17:39:07.365590
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-bridges.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-bridges.xml
+Completed at 2026-12-03 17:39:07.388147
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-containers.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-containers.xml
+Completed at 2026-12-03 17:39:07.411639
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-firewall.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-firewall.xml
+Completed at 2026-12-03 17:39:07.434720
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-lvm.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-lvm.xml
+Completed at 2026-12-03 17:39:07.458208
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-networks.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-networks.xml
+Completed at 2026-12-03 17:39:07.481498
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-nfs-mounts.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-nfs-mounts.xml
+Completed at 2026-12-03 17:39:07.505031
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-software-updates.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-software-updates.xml
+Completed at 2026-12-03 17:39:07.528427
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-storage-pools.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-storage-pools.xml
+Completed at 2026-12-03 17:39:07.551708
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-systemd-units.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-systemd-units.xml
+Completed at 2026-12-03 17:39:07.575059
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-virtual-machines.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-virtual-machines.xml
+Completed at 2026-12-03 17:39:07.599485
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-vlans.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-managing-vlans.xml
+Completed at 2026-12-03 17:39:07.622762
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-modifying-accounts.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-modifying-accounts.xml
+Completed at 2026-12-03 17:39:07.646555
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-modifying-raids.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-modifying-raids.xml
+Completed at 2026-12-03 17:39:07.669615
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-monitoring-data-flow.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-monitoring-data-flow.xml
+Completed at 2026-12-03 17:39:07.693187
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-mounting-partitions.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-mounting-partitions.xml
+Completed at 2026-12-03 17:39:07.716771
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-primary-servers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-primary-servers.xml
+Completed at 2026-12-03 17:39:07.740553
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-secondary-servers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-secondary-servers.xml
+Completed at 2026-12-03 17:39:07.764145
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-software-repositories.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-software-repositories.xml
+Completed at 2026-12-03 17:39:07.787237
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-switching-access.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-switching-access.xml
+Completed at 2026-12-03 17:39:07.810969
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-troubleshooting-selinux.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-troubleshooting-selinux.xml
+Completed at 2026-12-03 17:39:07.834736
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/configure-kdump.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/configure-kdump.xml
+Completed at 2026-12-03 17:39:07.858883
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/convert-yaml-to-json.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/convert-yaml-to-json.xml
+Completed at 2026-12-03 17:39:07.882917
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/copy-file-with-rsyc-configure-rsync-server.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/copy-file-with-rsyc-configure-rsync-server.xml
+Completed at 2026-12-03 17:39:07.906513
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cpu-check-temperature-configure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cpu-check-temperature-configure.xml
+Completed at 2026-12-03 17:39:07.930927
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cpu-check-temperature-get-data.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cpu-check-temperature-get-data.xml
+Completed at 2026-12-03 17:39:07.954850
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cpu-check-temperature-realtime.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cpu-check-temperature-realtime.xml
+Completed at 2026-12-03 17:39:07.977594
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/creating-agama-profile.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/creating-agama-profile.xml
+Completed at 2026-12-03 17:39:08.000520
+

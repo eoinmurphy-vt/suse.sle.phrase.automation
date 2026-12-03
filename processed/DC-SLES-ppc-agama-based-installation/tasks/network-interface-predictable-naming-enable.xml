@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<topic xml:id="network-interface-predictable-naming-enable"
+ role="task" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>Enabling the predictable naming scheme</title>
+    <!-- add author's e-mail -->
+    <meta name="maintainer" content="tbazant@suse.com" its:translate="no"/>
+    <abstract>
+      <para>
+        When &slea; boots, network interface names are assigned. There are
+        several strategies for assembling the interface names, mainly based on
+        information obtained by probing network hardware devices. For security
+        and administration purposes, it is crucial that the network interface
+        names are predictable and persist system reboots and hardware changes.
+        &systemd; together with <systemitem>udev</systemitem> rules introduce
+        such stable and customizable naming scheme.
+      </para>
+    </abstract>
+  </info>
+  <para>
+    You can enable the predictable naming scheme either during a new system
+    installation, or on an already installed system. Select one of the
+    following procedures that matches your case.
+  </para>
+  <procedure>
+    <title>Enabling the naming scheme during system installation</title>
+    <step>
+      <para>
+        Install the &productnameshort; installation media.
+      </para>
+    </step>
+    <step><para>Highlight the <guilabel>&productname; Installation</guilabel> option and press <guilabel>e</guilabel> to enter edit mode.</para>
+    <figure>
+        <title>Initial boot menu</title>
+        <mediaobject>
+          <imageobject role="fo">
+            <imagedata fileref="predictable-naming-boot.png" width="75%"/>
+          </imageobject>
+          <imageobject role="html">
+            <imagedata fileref="predictable-naming-boot.png" width="75%"/>
+          </imageobject>
+          <textobject role="description"><phrase>GNU GRUB bootloader edit view with kernel boot parameters</phrase>
+          </textobject>
+        </mediaobject>
+      </figure>
+    </step>
+    <step><para>At the end of the line that starts with <literal>linux</literal>, add a space and enter <code>net.ifnames=1</code>.</para>
+      <figure>
+        <title>Initial boot menu</title>
+        <mediaobject>
+          <imageobject role="fo">
+            <imagedata fileref="predictable-naming-grub.png" width="75%"/>
+          </imageobject>
+          <imageobject role="html">
+            <imagedata fileref="predictable-naming-grub.png" width="75%"/>
+          </imageobject>
+          <textobject role="description"><phrase>Initial boot menu</phrase>
+          </textobject>
+        </mediaobject>
+      </figure>
+    </step>
+    <step>
+      <para>
+        Press <keycombo><keycap function="control"/><keycap>X</keycap></keycombo> or <keycap>F10</keycap> to boot and continue with the regular system installation. 
+      </para>
+    </step>
+  </procedure>
+  <procedure>
+    <title>Enabling the naming scheme on an already installed system</title>
+    <step>
+      <para>
+        If the <package>biosdevname</package> package is installed, uninstall
+        it.
+      </para>
+<screen>&prompt.sudo;zypper rm biosdevname</screen>
+    </step>
+    <step>
+      <para>
+        Back up existing naming rules from
+        <filename>/etc/udev/rules.d</filename> if they exist, for example:
+      </para>
+<screen>&prompt.sudo;cp /etc/udev/rules.d/70-persistent-net.rules /backup</screen>
+<note><para>Remove the file <filename>/etc/udev/rules.d/70-persistent-net.rules</filename> if it exists, to enable
+  predictable network interface names.</para></note>
+    </step>
+    <step>
+      <para>
+        Regenerate the initrd.
+      </para>
+<screen>&prompt.sudo;dracut -f</screen>
+    </step>
+    <step>
+      <para>Open the Boot Loader &grub; and append <literal>net.ifnames=1</literal> to the kernel command
+        line.
+      </para>
+      <note><para>
+        To access the terminal through &cockpit; and enable predictable naming, log in to &cockpit; and click <guilabel>Terminal</guilabel>.
+       </para></note>
+      <screen>&prompt.sudo; vi /etc/default/grub</screen>
+      </step>
+      <step><para>Modify the <literal>GRUB_CMDLINE_LINUX</literal> line to append <literal>net.ifnames=1</literal>.</para>
+      <screen>GRUB_CMDLINE_LINUX="net.ifnames=1"</screen>
+      </step>
+      <step><para>Rebuild the &grub; configuration.</para>
+      <screen>&prompt.sudo; grub2-mkconfig -o /boot/grub2/grub.cfg</screen></step>
+      <step><para>Reboot the system.</para>
+      <screen>&prompt.sudo;reboot</screen></step>
+      <step><para>Verify the kernel boot line.</para>
+      <screen>&prompt.user;cat /proc/cmdline</screen></step>
+  </procedure>
+</topic>

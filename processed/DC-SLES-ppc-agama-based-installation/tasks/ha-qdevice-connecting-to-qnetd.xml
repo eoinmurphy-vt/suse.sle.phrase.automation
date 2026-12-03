@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+
+<!-- refers to legacy doc: https://github.com/SUSE/doc-sleha/blob/main/xml/ha_qdevice-qnetd.xml -->
+
+<topic xml:id="ha-qdevice-connecting-to-qnetd"
+ role="task" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>Connecting &qdevice; to the &qnet; server</title>
+    <meta name="maintainer" content="tahlia.richardson@suse.com" its:translate="no"/>
+    <abstract>
+      <xi:include href="../snippets/ha-qdevice.xml"/>
+      <para>
+        This procedure explains how to configure &qdevice; after the cluster is already
+        installed and running, not during the initial cluster setup.
+      </para>
+    </abstract>
+  </info>
+
+  <xi:include href="../snippets/ha-cluster-restart-warning.xml"/>
+  <xi:include href="../snippets/ha-dlm-warning.xml"/>
+
+  <itemizedlist>
+    <title>Prerequisites</title>
+    <listitem>
+      <para>
+        An existing &ha; cluster is already running.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        The latest <package>corosync-qdevice</package> package is installed on all nodes.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        The latest <package>corosync-qnetd</package> package is installed on the &qnet; server.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis>To connect to the &qnet; server as a <command>sudo</command> user:</emphasis>
+        The user must have passwordless <command>sudo</command> permission.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis>To connect to the &qnet; server as the &rootuser; user:</emphasis>
+        Passwordless SSH authentication must be configured between the nodes and the &qnet; server.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Perform this procedure on only one cluster node:
+  </para>
+  <procedure>
+    <step>
+      <para>
+        Log in either as the &rootuser; user or as a user with <command>sudo</command> privileges.
+      </para>
+    </step>
+    <step>
+      <para>
+        Check whether any resources are running:
+      </para>
+<screen>&prompt.user;<command>sudo crm status</command></screen>
+    </step>
+    <xi:include href="../snippets/ha-dlm-stop.xml"/>
+    <xi:include href="../snippets/ha-maintenance-mode-on.xml"/>
+    <step>
+      <para>
+        Run the &qdevice; stage of the cluster setup script, using the option
+        <option>--qnetd-hostname</option> to specify the IP address or host name
+        of the &qnet; server:
+      </para>
+<screen>&prompt.user;<command>sudo crm cluster init qdevice --qnetd-hostname <replaceable>[USER@]QNETD_SERVER</replaceable></command></screen>
+      <itemizedlist>
+        <listitem>
+          <para>
+            If you include a non-&rootuser; user name, a later step will prompt you for the user's
+            password and the script will configure passwordless SSH authentication from the nodes
+            to the &qnet; server.
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            If you omit a user name, the script defaults to the &rootuser; user, so passwordless
+            SSH authentication must already be configured for the nodes to access the &qnet; server.
+          </para>
+        </listitem>
+      </itemizedlist>
+      <variablelist>
+        <title>Additional options</title>
+        <para>
+          The setup script automatically uses the default values for the &qdevice; configuration.
+          If you need to change any of these settings, you can use the following options:
+        </para>
+        <varlistentry>
+          <term>&qnet; communication port</term>
+          <listitem>
+            <para>
+              The default is <literal>5403</literal>. You can use the <option>--qnetd-port</option>
+              option to specify a different port.
+            </para>
+          </listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Voting decision algorithm</term>
+          <listitem>
+            <para>
+              The default is <literal>ffsplit</literal>. You can use the
+              <option>--qdevice-algo</option> option to specify a different algorithm.
+            </para>
+            <itemizedlist>
+              <listitem>
+                <para>
+                  <literal>ffsplit</literal> (fifty-fifty split): If the cluster splits into two
+                  even partitions, one of the partitions gets the vote based on the results of
+                  heuristics checks and other factors. This algorithm is helpful for clusters with
+                  an even number of nodes.
+                </para>
+              </listitem>
+              <listitem>
+                <para>
+                  <literal>lms</literal> (last man standing): If only one remaining node can still
+                  communicate with the &qnet; server, that node gets the vote. This algorithm is
+                  helpful for clusters where only one <emphasis>active</emphasis> node needs to
+                  remain quorate.
+                </para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Tie-breaker method</term>
+          <listitem>
+            <para>
+              The default is <literal>lowest</literal>. You can use the
+              <option>--qdevice-tie-breaker</option> option to specify a different method.
+            </para>
+            <itemizedlist>
+              <listitem>
+                <para>
+                  <literal>lowest</literal>: The node with the lowest node ID gets the vote.
+                </para>
+              </listitem>
+              <listitem>
+                <para>
+                  <literal>highest</literal>: The node with the highest node ID gets the vote.
+                </para>
+              </listitem>
+              <listitem>
+                <para>
+                  Alternatively, you can set a specific node ID. The designated node always gets
+                  the vote.
+                </para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>TLS for client certificate checking</term>
+          <listitem>
+            <para>
+              The default is <literal>on</literal>. You can use the <option>--qdevice-tls</option>
+              option to specify a different setting.
+            </para>
+            <itemizedlist>
+              <listitem>
+                <para>
+                  <literal>off</literal>: TLS isn't required and shouldn't be tried.
+                </para>
+              </listitem>
+              <listitem>
+                <para>
+                  <literal>on</literal>: Attempt to connect with TLS, but connect without TLS if it
+                  isn't available.
+                </para>
+              </listitem>
+              <listitem>
+                <para>
+                  <literal>required</literal>: TLS is mandatory, so &qdevice; exits with an error
+                  if TLS isn't available.
+                </para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Heuristics commands</term>
+          <listitem>
+            <para>
+              You can use the <option>--qdevice-heuristics</option> option to specify heuristics
+              commands to assist in quorum calculation. You can enter one command, multiple commands
+              separated by semicolons, or the path to a script file. The commands can be written in
+              any programming language.
+            </para>
+            <para>
+              If you use heuristics commands, you must also use the
+              <option>--qdevice-heuristics-mode</option> option to specify the mode of operation.
+              The default is <literal>sync</literal>.
+            </para>
+            <itemizedlist>
+              <listitem>
+                <para>
+                  <literal>sync</literal>: &qdevice; runs heuristics when the cluster services start
+                  (or restart), when the cluster membership changes, and when nodes connect to the
+                  &qnet; server.
+                </para>
+              </listitem>
+              <listitem>
+                <para>
+                  <literal>on</literal>: &qdevice; runs heuristics in the same scenarios as
+                  <literal>sync</literal> and also at regular intervals.
+                </para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+    </step>
+    <step>
+      <para>
+        If required, the script prompts you for the password of the &qnet; server, then configures
+        passwordless SSH authentication between the cluster nodes and the &qnet; server.
+      </para>
+      <para>
+        The script configures &qdevice; on the nodes, completes the &qnet; server's configuration,
+        and restarts the cluster services.
+      </para>
+    </step>
+    <xi:include href="../snippets/ha-maintenance-mode-off.xml"/>
+    <xi:include href="../snippets/ha-dlm-start.xml"/>
+  </procedure>
+</topic>

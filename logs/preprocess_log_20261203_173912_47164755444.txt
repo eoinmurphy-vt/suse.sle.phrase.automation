@@ -1,0 +1,178 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-running-containers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-running-containers.xml
+Completed at 2026-12-03 17:39:12.006666
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-start-stop-restart-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-start-stop-restart-pods.xml
+Completed at 2026-12-03 17:39:12.030121
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-starting-containers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-starting-containers.xml
+Completed at 2026-12-03 17:39:12.053399
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/podman-stopping-containers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/podman-stopping-containers.xml
+Completed at 2026-12-03 17:39:12.076893
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/post-installation-troubleshooting-agama-automated-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/post-installation-troubleshooting-agama-automated-installation.xml
+Completed at 2026-12-03 17:39:12.099676
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/prepare-alp-vm.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/prepare-alp-vm.xml
+Completed at 2026-12-03 17:39:12.122027
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rear-configuring.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rear-configuring.xml
+Completed at 2026-12-03 17:39:12.144676
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rear-creating-recovery-system.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rear-creating-recovery-system.xml
+Completed at 2026-12-03 17:39:12.167092
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rear-installing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rear-installing.xml
+Completed at 2026-12-03 17:39:12.189492
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rear-recovering-from-disaster.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rear-recovering-from-disaster.xml
+Completed at 2026-12-03 17:39:12.211837
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rear-testing-recovery-system.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rear-testing-recovery-system.xml
+Completed at 2026-12-03 17:39:12.235402
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-accessing-scc-behind-firewall.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-accessing-scc-behind-firewall.xml
+Completed at 2026-12-03 17:39:12.258472
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-configuring-with-ansible.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-configuring-with-ansible.xml
+Completed at 2026-12-03 17:39:12.281139
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-deploying-on-kubernetes.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-deploying-on-kubernetes.xml
+Completed at 2026-12-03 17:39:12.303759
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-enabling-slp-announcements.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-enabling-slp-announcements.xml
+Completed at 2026-12-03 17:39:12.326153
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-installing-during-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-installing-during-installation.xml
+Completed at 2026-12-03 17:39:12.348322
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-installing-existing-system.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-installing-existing-system.xml
+Completed at 2026-12-03 17:39:12.371115
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-custom-repositories.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-custom-repositories.xml
+Completed at 2026-12-03 17:39:12.394625
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-deleting-data.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-deleting-data.xml
+Completed at 2026-12-03 17:39:12.417848
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-enabling-disabling-repositories.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-enabling-disabling-repositories.xml
+Completed at 2026-12-03 17:39:12.440719
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-exporting-importing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-exporting-importing.xml
+Completed at 2026-12-03 17:39:12.464867
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-obtaining-credentials.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-obtaining-credentials.xml
+Completed at 2026-12-03 17:39:12.488156
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-packages.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-packages.xml
+Completed at 2026-12-03 17:39:12.510748
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-synchronizing-metadata.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-mirroring-synchronizing-metadata.xml
+Completed at 2026-12-03 17:39:12.533210
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-regenerating-certificates.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-regenerating-certificates.xml
+Completed at 2026-12-03 17:39:12.555719
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rmt-upgrading-sle15-to-sle16.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rmt-upgrading-sle15-to-sle16.xml
+Completed at 2026-12-03 17:39:12.578385
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-docker-running-applications.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-docker-running-applications.xml
+Completed at 2026-12-03 17:39:12.600640
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-docker-shielding-applications.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-docker-shielding-applications.xml
+Completed at 2026-12-03 17:39:12.623783
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-evaluate-with-hwlat.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-evaluate-with-hwlat.xml
+Completed at 2026-12-03 17:39:12.647389
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-install-kernel.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-install-kernel.xml
+Completed at 2026-12-03 17:39:12.670649
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-measure-cyclictest.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-measure-cyclictest.xml
+Completed at 2026-12-03 17:39:12.694015
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-prep.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-hardware-testing-prep.xml
+Completed at 2026-12-03 17:39:12.717513
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-change-io-priority.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-change-io-priority.xml
+Completed at 2026-12-03 17:39:12.740781
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-change-io-scheduler.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-change-io-scheduler.xml
+Completed at 2026-12-03 17:39:12.764174
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-shielding-systemd.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-shielding-systemd.xml
+Completed at 2026-12-03 17:39:12.786853
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-tune-io-scheduler.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/rt-io-cpu-tuning-tune-io-scheduler.xml
+Completed at 2026-12-03 17:39:12.809432
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sap-install-patterns.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sap-install-patterns.xml
+Completed at 2026-12-03 17:39:12.832927
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/saptune-configure.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/saptune-configure.xml
+Completed at 2026-12-03 17:39:12.856053
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/saptune-install.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/saptune-install.xml
+Completed at 2026-12-03 17:39:12.878359
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/saptune-manage-sap-notes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/saptune-manage-sap-notes.xml
+Completed at 2026-12-03 17:39:12.901720
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/saptune-manage-sap-sols.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/saptune-manage-sap-sols.xml
+Completed at 2026-12-03 17:39:12.925026
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/saptune-staging.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/saptune-staging.xml
+Completed at 2026-12-03 17:39:12.947563
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/saptune-tuning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/saptune-tuning.xml
+Completed at 2026-12-03 17:39:12.971125
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/saptune-verify.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/saptune-verify.xml
+Completed at 2026-12-03 17:39:12.996018
+

@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This file originates from the project https://github.com/openSUSE/doc-kit -->
+<!-- This file can be edited downstream. -->
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<!-- refers to legacy doc: <add github link to legacy doc piece, if applicable> -->
+<!-- point back to this document with a similar comment added to your legacy doc piece -->
+<!-- refer to README.md for file and id naming conventions -->
+<!-- metadata is dealt with on the assembly level -->
+<topic xml:id="autoyast-agama-compatibility-reference"
+ role="reference" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>Compatibility between &ay; and &agama; profiles</title>
+    <!-- can be changed via merge in the assembly -->
+    <meta name="maintainer" content="souvik.sarkar@suse.com" its:translate="no"/>
+    <abstract>
+      <!-- can be changed via merge in the assembly -->
+      <para>
+        &ay; has long been the standard for unattended and automated installations in
+        &productname; systems. &agama; takes a different approach to system configuration and
+        deployment, using JSON or Jsonnet instead of the XML profiles of &ay;.
+      </para>
+      <para>
+        This section lists, element by element, which &ay; profile sections carry over when
+        migrating to an &agama; profile, based on the upstream compatibility matrix maintained by
+        the &agama; project and cross-checked against the &agama; &ay; conversion code as of
+        2026-08-19, where noted.
+      </para>
+    </abstract>
+  </info>
+  <section xml:id="autoyast-compatibility-legend">
+    <title>How to read the compatibility tables</title>
+    <para>
+      Most sections below include a table with the following columns.
+    </para>
+    <important>
+      <title>What <quote>Supported</quote> means</title>
+      <para>
+        Each table lists only &ay; elements that &suse; officially supports in &agama;. An
+        element that is not listed is not supported.
+      </para>
+    </important>
+    <variablelist>
+      <varlistentry>
+        <term>&ay;</term>
+        <listitem>
+          <para>
+            Name of the &ay; element.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Supported</term>
+        <listitem>
+          <para>
+            Always <emphasis>Supported</emphasis>, kept as a column heading for consistency with
+            the table's other columns.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>&agama;</term>
+        <listitem>
+          <para>
+            Name of the corresponding &agama; profile element, if any.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term>Notes</term>
+        <listitem>
+          <para>
+            Any comment or reason about the element.
+          </para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+  <section xml:id="autoyast-add-on">
+    <title><literal>add-on</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <section xml:id="autoyast-add-on-add-on-products">
+      <title><literal>add-on/add_on_products</literal></title>
+      <para>
+        This section is supported.
+      </para>
+      <table frame="all">
+        <title><literal>add-on/add_on_products</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>media_url</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].url</literal></entry><entry/></row>
+            <row><entry><literal>alias</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].alias</literal></entry><entry/></row>
+            <row><entry><literal>priority</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].priority</literal></entry><entry/></row>
+            <row><entry><literal>name</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].name</literal></entry><entry/></row>
+            <row><entry><literal>product_dir</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].productDir</literal></entry><entry/></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section xml:id="autoyast-add-on-add-on-others">
+      <title><literal>add-on/add_on_others</literal></title>
+      <para>
+        This section is supported.
+      </para>
+      <table frame="all">
+        <title><literal>add-on/add_on_others</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>media_url</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].url</literal></entry><entry/></row>
+            <row><entry><literal>alias</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].alias</literal></entry><entry/></row>
+            <row><entry><literal>priority</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].priority</literal></entry><entry/></row>
+            <row><entry><literal>name</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].name</literal></entry><entry/></row>
+            <row><entry><literal>product_dir</literal></entry><entry>Supported</entry><entry><literal>software.extraRepositories[].productDir</literal></entry><entry>&agama; accepts the value but ignores it.</entry></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+  </section>
+  <section xml:id="autoyast-bootloader">
+    <title><literal>bootloader</literal></title>
+    <para>
+      Supported via its <literal>bootloader/global</literal> subsection below; the
+      <literal>bootloader</literal> section's own direct attributes
+      (<literal>device_map</literal>, <literal>loader_type</literal>) are not.
+    </para>
+    <section xml:id="autoyast-bootloader-global">
+      <title><literal>bootloader/global</literal></title>
+      <para>
+        This section is supported.
+      </para>
+      <table frame="all">
+        <title><literal>bootloader/global</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>append</literal></entry><entry>Supported</entry><entry><literal>bootloader.extraKernelParams</literal></entry><entry/></row>
+            <row><entry><literal>timeout</literal></entry><entry>Supported</entry><entry><literal>bootloader.timeout</literal></entry><entry>A negative value maps to <literal>bootloader.stopOnBootMenu: true</literal> instead.</entry></row>
+            <row><entry><literal>update_nvram</literal></entry><entry>Supported</entry><entry><literal>bootloader.updateNvram</literal></entry><entry/></row>
+                                              </tbody>
+        </tgroup>
+      </table>
+    </section>
+  </section>
+  <section xml:id="autoyast-dasd">
+    <title><literal>dasd</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>dasd</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>channel</literal></entry><entry>Supported</entry><entry><literal>dasd.devices[].channel</literal></entry><entry/></row>
+            <row><entry><literal>diag</literal></entry><entry>Supported</entry><entry><literal>dasd.devices[].diag</literal></entry><entry/></row>
+        </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-files">
+    <title><literal>files</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>files</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>file_path</literal></entry><entry>Supported</entry><entry><literal>files[].destination</literal></entry><entry>Creating directories by using a trailing slash is not yet supported.</entry></row>
+            <row><entry><literal>file_contents</literal></entry><entry>Supported</entry><entry><literal>files[].content</literal></entry><entry/></row>
+            <row><entry><literal>file_location</literal></entry><entry>Supported</entry><entry><literal>files[].url</literal></entry><entry/></row>
+            <row><entry><literal>file_owner</literal></entry><entry>Supported</entry><entry/><entry>In &agama; it is split into <literal>files[].user</literal> and <literal>files[].group</literal>.</entry></row>
+            <row><entry><literal>file_permissions</literal></entry><entry>Supported</entry><entry><literal>files[].permissions</literal></entry><entry/></row>
+                  </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-iscsi-client">
+    <title><literal>iscsi-client</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>iscsi-client</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>initiatorname</literal></entry><entry>Supported</entry><entry><literal>iscsi.initiator</literal></entry><entry/></row>
+                  </tbody>
+      </tgroup>
+    </table>
+    <section xml:id="autoyast-iscsi-client-targets">
+      <title><literal>iscsi-client/targets[]</literal></title>
+      <para>
+        This section is supported.
+      </para>
+      <table frame="all">
+        <title><literal>iscsi-client/targets[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>portal</literal></entry><entry>Supported</entry><entry><literal>iscsi.targets[].address</literal></entry><entry>Split into two values, <literal>iscsi.targets[].address</literal> and <literal>iscsi.targets[].port</literal>.</entry></row>
+            <row><entry><literal>startup</literal></entry><entry>Supported</entry><entry><literal>iscsi.targets[].startup</literal></entry><entry/></row>
+            <row><entry><literal>target</literal></entry><entry>Supported</entry><entry><literal>iscsi.targets[].name</literal></entry><entry/></row>
+            <row><entry><literal>iface</literal></entry><entry>Supported</entry><entry><literal>iscsi.targets[].interface</literal></entry><entry/></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+  </section>
+  <section xml:id="autoyast-kdump">
+    <title><literal>kdump</literal></title>
+    <para>
+      Unsupported. There are plans to support this section in the future.
+    </para>
+  </section>
+  <section xml:id="autoyast-keyboard">
+    <title><literal>keyboard</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>keyboard</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>keymap</literal></entry><entry>Supported</entry><entry><literal>l10n.keymap</literal></entry><entry/></row>
+                                                                              </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-language">
+    <title><literal>language</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>language</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>language</literal></entry><entry>Supported</entry><entry><literal>l10n.locale</literal></entry><entry/></row>
+                  </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-networking">
+    <title><literal>networking</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>networking</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>ipv6</literal></entry><entry>Supported</entry><entry/><entry>It affects both <literal>method4</literal> and <literal>method6</literal>.</entry></row>
+                                                                                                  </tbody>
+      </tgroup>
+    </table>
+    <section xml:id="autoyast-networking-dns">
+      <title><literal>networking/dns</literal></title>
+      <para>
+        This section is supported.
+      </para>
+      <table frame="all">
+        <title><literal>networking/dns</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>hostname</literal></entry><entry>Supported</entry><entry><literal>hostname.static</literal></entry><entry/></row>
+            <row><entry><literal>nameservers</literal></entry><entry>Supported</entry><entry><literal>network.connections[].nameservers</literal></entry><entry>Copied to each connection.</entry></row>
+            <row><entry><literal>searchlist</literal></entry><entry>Supported</entry><entry><literal>network.connections[].dnsSearchList</literal></entry><entry>Copied to each connection.</entry></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section xml:id="autoyast-networking-interfaces">
+      <title><literal>networking/interfaces[]</literal></title>
+      <para>
+        This section is supported. It corresponds to the &agama; <literal>connections</literal>
+        element, but the format is not exactly the same. Besides regular Ethernet and wireless
+        devices, &agama; also supports bonding, bridge, and VLAN interfaces.
+      </para>
+      <para>
+        &agama; determines the interface type from the fields present in the &ay; interface
+        definition, not from an explicit type field:
+      </para>
+      <itemizedlist>
+        <listitem>
+          <para>
+            An interface is a bond if it defines at least one <literal>bonding_slaveN</literal>
+            element.
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            An interface is a bridge if it defines <literal>bridge_ports</literal>, or if it is
+            explicitly marked with <literal>&lt;bridge&gt;yes&lt;/bridge&gt;</literal>.
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            An interface is a VLAN if it defines <literal>etherdevice</literal> or
+            <literal>vlan_id</literal>.
+          </para>
+        </listitem>
+      </itemizedlist>
+      <table frame="all">
+        <title><literal>networking/interfaces[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>device</literal></entry><entry>Supported</entry><entry><literal>network.connections[].interface</literal></entry><entry/></row>
+            <row><entry><literal>name</literal></entry><entry>Supported</entry><entry><literal>network.connections[].id</literal></entry><entry/></row>
+            <row><entry><literal>bootproto</literal></entry><entry>Supported</entry><entry><literal>network.connections[].method4</literal>, <literal>network.connections[].method6</literal></entry><entry>Different set of values. <literal>ibft</literal> and <literal>dhcp+autoip</literal> fall back to <literal>auto</literal>.</entry></row>
+            <row><entry><literal>startmode</literal></entry><entry>Supported</entry><entry><literal>network.connections[].autoconnect</literal></entry><entry><literal>manual</literal> and <literal>off</literal> disable the auto-connection and keep the connection down. The rest enable it.</entry></row>
+            <row><entry><literal>lladdr</literal></entry><entry>Supported</entry><entry><literal>network.connections[].macAddress</literal></entry><entry/></row>
+            <row><entry><literal>ipaddr</literal></entry><entry>Supported</entry><entry><literal>network.connections[].addresses[]</literal></entry><entry/></row>
+            <row><entry><literal>prefixlen</literal></entry><entry>Supported</entry><entry><literal>network.connections[].addresses[]</literal></entry><entry/></row>
+            <row><entry><literal>netmask</literal></entry><entry>Supported</entry><entry><literal>network.connections[].addresses[]</literal></entry><entry/></row>
+            <row><entry><literal>aliases</literal></entry><entry>Supported</entry><entry><literal>network.connections[].addresses[]</literal></entry><entry/></row>
+            <row><entry><literal>broadcast</literal></entry><entry>Supported</entry><entry><literal>network.connections[].addresses[]</literal></entry><entry/></row>
+            <row><entry><literal>network</literal></entry><entry>Supported</entry><entry><literal>network.connections[].addresses[]</literal></entry><entry/></row>
+            <row><entry><literal>wireless</literal></entry><entry>Supported</entry><entry><literal>network.connections[].wireless</literal></entry><entry>It uses a different format.</entry></row>
+            <row><entry><literal>bonding_master</literal></entry><entry>Supported</entry><entry/><entry>Implied by the presence of the <literal>bonding_slaveN</literal> elements.</entry></row>
+            <row><entry><literal>bonding_module_opts</literal></entry><entry>Supported</entry><entry><literal>network.connections[].bond.options</literal></entry><entry>The <literal>mode</literal> option is set in <literal>network.connections[].bond.mode</literal> instead. Numeric modes (for example, <literal>mode=1</literal>) are supported too.</entry></row>
+            <row><entry><literal>bonding_slave0</literal>&ndash;<literal>bonding_slave9</literal></entry><entry>Supported</entry><entry><literal>network.connections[].bond.ports[]</literal></entry><entry/></row>
+            <row><entry><literal>bridge</literal></entry><entry>Supported</entry><entry/><entry>Implied by the presence of the <literal>bridge_ports</literal> element.</entry></row>
+            <row><entry><literal>bridge_forward_delay</literal></entry><entry>Supported</entry><entry><literal>network.connections[].bridge.forwardDelay</literal></entry><entry>Negative values are ignored.</entry></row>
+            <row><entry><literal>bridge_forwarddelay</literal></entry><entry>Supported</entry><entry><literal>network.connections[].bridge.forwardDelay</literal></entry><entry>Deprecated spelling of <literal>bridge_forward_delay</literal>.</entry></row>
+            <row><entry><literal>bridge_ports</literal></entry><entry>Supported</entry><entry><literal>network.connections[].bridge.ports[]</literal></entry><entry/></row>
+            <row><entry><literal>bridge_stp</literal></entry><entry>Supported</entry><entry><literal>network.connections[].bridge.stp</literal></entry><entry/></row>
+            <row><entry><literal>etherdevice</literal></entry><entry>Supported</entry><entry><literal>network.connections[].vlan.parent</literal></entry><entry>Inferred from the device name (for example, <literal>eth0</literal> for <literal>eth0.10</literal>) when not set.</entry></row>
+            <row><entry><literal>vlan_id</literal></entry><entry>Supported</entry><entry><literal>network.connections[].vlan.id</literal></entry><entry>Inferred from the device name (for example, 10 for <literal>eth0.10</literal>) when not set. Must be lower than 4095, which is reserved.</entry></row>
+            <row><entry><literal>wireless_auth_mode</literal></entry><entry>Supported</entry><entry><literal>network.connections[].wireless.security</literal></entry><entry>Maps <literal>psk</literal> to <literal>wpa-psk</literal> and <literal>eap</literal> to <literal>wpa-eap</literal>; anything else becomes <literal>none</literal>.</entry></row>
+            <row><entry><literal>wireless_essid</literal></entry><entry>Supported</entry><entry><literal>network.connections[].wireless.ssid</literal></entry><entry/></row>
+            <row><entry><literal>wireless_mode</literal></entry><entry>Supported</entry><entry><literal>network.connections[].wireless.mode</literal></entry><entry>Maps <literal>ad-hoc</literal> to <literal>adhoc</literal>, <literal>master</literal> to <literal>ap</literal>, and <literal>managed</literal> to <literal>infrastructure</literal>.</entry></row>
+            <row><entry><literal>wireless_wpa_password</literal></entry><entry>Supported</entry><entry><literal>network.connections[].wireless.password</literal></entry><entry/></row>
+            <row><entry><literal>wireless_wpa_psk</literal></entry><entry>Supported</entry><entry><literal>network.connections[].wireless.password</literal></entry><entry/></row>
+          </tbody>
+        </tgroup>
+      </table>
+      <warning>
+        <title>Bonding conversion could produce an invalid profile</title>
+        <para>
+          If converting &ay; bonding configuration produces an invalid &agama; profile with the
+          generated <literal>bond</literal> section nested into itself
+          (<literal>{"bond": {"bond": {...}}}</literal>), which the &agama; profile schema
+          rejects, correct the <literal>bond</literal> section manually before loading the
+          profile.
+        </para>
+      </warning>
+    </section>
+  </section>
+  <section xml:id="autoyast-ntp-client">
+    <title><literal>ntp-client</literal></title>
+    <para>
+      Supported via its <literal>ntp-client/ntp_servers[]</literal> subsection below; the
+      <literal>ntp-client</literal> section's own direct attributes
+      (<literal>ntp_policy</literal>, <literal>ntp_sync</literal>) are not.
+    </para>
+    <section xml:id="autoyast-ntp-client-ntp-servers">
+      <title><literal>ntp-client/ntp_servers[]</literal></title>
+      <para>
+        This section is supported. All servers are considered of type <literal>pool</literal>.
+      </para>
+      <table frame="all">
+        <title><literal>ntp-client/ntp_servers[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>address</literal></entry><entry>Supported</entry><entry><literal>ntp.sources[].address</literal></entry><entry/></row>
+            <row><entry><literal>iburst</literal></entry><entry>Supported</entry><entry><literal>ntp.sources[].iburst</literal></entry><entry/></row>
+            <row><entry><literal>offline</literal></entry><entry>Supported</entry><entry><literal>ntp.sources[].offline</literal></entry><entry/></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+  </section>
+  <section xml:id="autoyast-proxy">
+    <title><literal>proxy</literal></title>
+    <para>
+      Unsupported. There are plans to support this section in the future. Meanwhile, set the proxy
+      using the kernel's command line.
+    </para>
+  </section>
+  <section xml:id="autoyast-scripts">
+    <title><literal>scripts</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <note>
+      <title>No interpreter selection</title>
+      <para>
+        None of the <literal>scripts</literal> subsections below support selecting an
+        <literal>interpreter</literal>. Use the shebang line in your scripts instead.
+      </para>
+    </note>
+    <section xml:id="autoyast-scripts-pre-scripts">
+      <title><literal>scripts/pre-scripts[]</literal></title>
+      <para>
+        This section is supported, but not by translating it into the profile's
+        <literal>scripts.pre</literal> field. Instead, &agama; wraps and runs &ay;
+        pre-scripts directly using the pre-script mechanism of &ay; (confirmed in the &agama;
+        source: <literal>PreScript</literal> subclasses &ay; script handling and only
+        overrides the log/script storage paths), so their timing and behavior match a classic
+        &ay; installation. None of the fields below are exposed as native &agama; profile fields
+        for that reason.
+      </para>
+      <table frame="all">
+        <title><literal>scripts/pre-scripts[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>filename</literal></entry><entry>Supported</entry><entry/><entry/></row>
+            <row><entry><literal>location</literal></entry><entry>Supported</entry><entry/><entry/></row>
+            <row><entry><literal>source</literal></entry><entry>Supported</entry><entry/><entry/></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section xml:id="autoyast-scripts-postpartitioning-scripts">
+      <title><literal>scripts/postpartitioning-scripts[]</literal></title>
+      <para>
+        This section is supported.
+      </para>
+      <table frame="all">
+        <title><literal>scripts/postpartitioning-scripts[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>filename</literal></entry><entry>Supported</entry><entry><literal>scripts.postPartitioning[].name</literal></entry><entry/></row>
+            <row><entry><literal>location</literal></entry><entry>Supported</entry><entry><literal>scripts.postPartitioning[].url</literal></entry><entry/></row>
+            <row><entry><literal>source</literal></entry><entry>Supported</entry><entry><literal>scripts.postPartitioning[].content</literal></entry><entry/></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section xml:id="autoyast-scripts-chroot-scripts">
+      <title><literal>scripts/chroot-scripts[]</literal></title>
+      <para>
+        This section is supported. The current &agama; converter (<literal>ScriptsReader</literal>
+        in the &agama; source) maps <literal>chroot-scripts</literal> into the profile's
+        <literal>scripts.post</literal> array, adding a <literal>chroot</literal> flag taken from
+        the &ay; <literal>chrooted</literal> attribute. There is no separate
+        <literal>scripts.chroot</literal> field in the &agama; profile schema.
+      </para>
+      <table frame="all">
+        <title><literal>scripts/chroot-scripts[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>filename</literal></entry><entry>Supported</entry><entry><literal>scripts.post[].name</literal></entry><entry/></row>
+            <row><entry><literal>location</literal></entry><entry>Supported</entry><entry><literal>scripts.post[].url</literal></entry><entry/></row>
+            <row><entry><literal>source</literal></entry><entry>Supported</entry><entry><literal>scripts.post[].content</literal></entry><entry/></row>
+            <row><entry><literal>chrooted</literal></entry><entry>Supported</entry><entry><literal>scripts.post[].chroot</literal></entry><entry>Defaults to <literal>false</literal> if not set.</entry></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section xml:id="autoyast-scripts-post-scripts">
+      <title><literal>scripts/post-scripts[]</literal></title>
+      <para>
+        This section is supported. Its scripts are merged into the &agama;
+        <literal>scripts.init</literal> array together with <literal>init-scripts</literal>
+        (below), with <literal>post-scripts</literal> entries applied first.
+      </para>
+      <table frame="all">
+        <title><literal>scripts/post-scripts[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>filename</literal></entry><entry>Supported</entry><entry><literal>scripts.init[].name</literal></entry><entry/></row>
+            <row><entry><literal>location</literal></entry><entry>Supported</entry><entry><literal>scripts.init[].url</literal></entry><entry/></row>
+            <row><entry><literal>source</literal></entry><entry>Supported</entry><entry><literal>scripts.init[].content</literal></entry><entry/></row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+    <section xml:id="autoyast-scripts-init-scripts">
+      <title><literal>scripts/init-scripts[]</literal></title>
+      <para>
+        This section is supported.
+      </para>
+      <table frame="all">
+        <title><literal>scripts/init-scripts[]</literal> compatibility</title>
+        <tgroup cols="4">
+          <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+          </thead>
+          <tbody>
+            <row><entry><literal>filename</literal></entry><entry>Supported</entry><entry><literal>scripts.init[].name</literal></entry><entry/></row>
+            <row><entry><literal>location</literal></entry><entry>Supported</entry><entry><literal>scripts.init[].url</literal></entry><entry/></row>
+            <row><entry><literal>source</literal></entry><entry>Supported</entry><entry><literal>scripts.init[].content</literal></entry><entry/></row>
+                      </tbody>
+        </tgroup>
+      </table>
+    </section>
+  </section>
+  <section xml:id="autoyast-services-manager">
+    <title><literal>services-manager</literal></title>
+    <para>
+      This section is supported. &agama; does not implement support for enabling or disabling
+      services on demand, so this section is converted into a post-installation script that
+      enables or disables the services instead.
+    </para>
+    <table frame="all">
+      <title><literal>services-manager</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+          <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+          <row><entry><literal>default_target</literal></entry><entry>Supported</entry><entry/><entry>Added as a <command>systemctl set-default</command> call in the post-installation script.</entry></row>
+          <row><entry><literal>enable[]</literal></entry><entry>Supported</entry><entry/><entry>Services are enabled in the post-installation script.</entry></row>
+          <row><entry><literal>disable[]</literal></entry><entry>Supported</entry><entry/><entry>Services are disabled in the post-installation script.</entry></row>
+          <row><entry><literal>on_demand[]</literal></entry><entry>Supported</entry><entry/><entry>Services are enabled on demand in the post-installation script.</entry></row>
+        </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-software">
+    <title><literal>software</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>software</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>packages[]</literal></entry><entry>Supported</entry><entry><literal>software.packages[]</literal></entry><entry/></row>
+            <row><entry><literal>patterns[]</literal></entry><entry>Supported</entry><entry><literal>software.patterns[]</literal></entry><entry/></row>
+            <row><entry><literal>products[]</literal></entry><entry>Supported</entry><entry><literal>product.id</literal></entry><entry>Only the first entry is used.</entry></row>
+                                      </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-suse-register">
+    <title><literal>suse_register</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>suse_register</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>do_registration</literal></entry><entry>Supported</entry><entry/><entry>The whole <literal>suse_register</literal> section is ignored if set to <literal>false</literal>.</entry></row>
+            <row><entry><literal>email</literal></entry><entry>Supported</entry><entry><literal>product.registrationEmail</literal></entry><entry/></row>
+            <row><entry><literal>reg_code</literal></entry><entry>Supported</entry><entry><literal>product.registrationCode</literal></entry><entry/></row>
+            <row><entry><literal>reg_server</literal></entry><entry>Supported</entry><entry><literal>product.registrationUrl</literal></entry><entry/></row>
+            <row><entry><literal>reg_server_cert_fingerprint</literal></entry><entry>Supported</entry><entry><literal>security.sslCertificates[].fingerprint</literal></entry><entry/></row>
+            <row><entry><literal>reg_server_cert_fingerprint_type</literal></entry><entry>Supported</entry><entry><literal>security.sslCertificates[].algorithm</literal></entry><entry/></row>
+            <row><entry><literal>addons[]</literal></entry><entry>Supported</entry><entry><literal>product.addons[]</literal></entry><entry>Does not check dependencies. Registers add-ons in the given order.</entry></row>
+                  </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-timezone">
+    <title><literal>timezone</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>timezone</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>timezone</literal></entry><entry>Supported</entry><entry><literal>l10n.timezone</literal></entry><entry/></row>
+                  </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-users">
+    <title><literal>users[]</literal></title>
+    <para>
+      This section is supported. Only the &rootuser; and the first user are considered.
+    </para>
+    <table frame="all">
+      <title><literal>users[]</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>username</literal></entry><entry>Supported</entry><entry><literal>user.userName</literal></entry><entry/></row>
+            <row><entry><literal>fullName</literal></entry><entry>Supported</entry><entry><literal>user.fullName</literal></entry><entry/></row>
+            <row><entry><literal>password</literal></entry><entry>Supported</entry><entry><literal>user.password</literal> or <literal>root.password</literal></entry><entry>Applies to whichever of <literal>user</literal> or <literal>root</literal> the entry represents.</entry></row>
+            <row><entry><literal>encrypted</literal></entry><entry>Supported</entry><entry><literal>user.hashedPassword</literal> or <literal>root.hashedPassword</literal></entry><entry>If set to <literal>true</literal>, &agama; uses <literal>hashedPassword</literal> instead of <literal>password</literal>.</entry></row>
+            <row><entry><literal>authorized_keys</literal></entry><entry>Supported</entry><entry><literal>user.sshPublicKeys</literal></entry><entry/></row>
+        </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-zfcp">
+    <title><literal>zfcp</literal></title>
+    <para>
+      This section is supported.
+    </para>
+    <table frame="all">
+      <title><literal>zfcp</literal> compatibility</title>
+      <tgroup cols="4">
+        <thead>
+            <row><entry>&ay;</entry><entry>Supported</entry><entry>&agama;</entry><entry>Notes</entry></row>
+        </thead>
+        <tbody>
+            <row><entry><literal>controller_id</literal></entry><entry>Supported</entry><entry><literal>zfcp.devices[].channel</literal></entry><entry/></row>
+            <row><entry><literal>wwpn</literal></entry><entry>Supported</entry><entry><literal>zfcp.devices[].wwpn</literal></entry><entry/></row>
+            <row><entry><literal>fcp_lun</literal></entry><entry>Supported</entry><entry><literal>zfcp.devices[].lun</literal></entry><entry/></row>
+        </tbody>
+      </tgroup>
+    </table>
+  </section>
+  <section xml:id="autoyast-unsupported-sections">
+    <title>Unsupported sections</title>
+    <para>
+      The following sections are not supported and there are no plans to support them in the
+      future:
+    </para>
+    <itemizedlist>
+      <listitem><para><literal>audit-laf</literal></para></listitem>
+      <listitem><para><literal>auth-client</literal></para></listitem>
+      <listitem><para><literal>configuration_management</literal></para></listitem>
+      <listitem><para><literal>deploy_image</literal></para></listitem>
+      <listitem><para><literal>dhcp-server</literal></para></listitem>
+      <listitem><para><literal>dns-server</literal></para></listitem>
+      <listitem><para><literal>fcoe-client</literal></para></listitem>
+      <listitem><para><literal>firstboot</literal></para></listitem>
+      <listitem><para><literal>ftp-server</literal></para></listitem>
+      <listitem><para><literal>general</literal></para></listitem>
+      <listitem><para><literal>groups</literal></para></listitem>
+      <listitem><para><literal>host</literal></para></listitem>
+      <listitem><para><literal>http-server</literal></para></listitem>
+      <listitem><para><literal>mail</literal></para></listitem>
+      <listitem><para><literal>nfs</literal></para></listitem>
+      <listitem><para><literal>nfs_server</literal></para></listitem>
+      <listitem><para><literal>nis</literal></para></listitem>
+      <listitem><para><literal>nis_server</literal></para></listitem>
+      <listitem><para><literal>printer</literal></para></listitem>
+      <listitem><para><literal>report</literal></para></listitem>
+      <listitem><para><literal>samba-client</literal></para></listitem>
+      <listitem><para><literal>sound</literal></para></listitem>
+      <listitem><para><literal>squid</literal></para></listitem>
+      <listitem><para><literal>ssh_import</literal></para></listitem>
+      <listitem><para><literal>sysconfig</literal></para></listitem>
+      <listitem><para><literal>tftp-server</literal></para></listitem>
+      <listitem><para><literal>upgrade</literal></para></listitem>
+    </itemizedlist>
+  </section>
+</topic>

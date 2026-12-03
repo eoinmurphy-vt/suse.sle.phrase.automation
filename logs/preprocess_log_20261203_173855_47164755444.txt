@@ -1,0 +1,210 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/kernel-control-groups.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/kernel-control-groups.asm.xml
+Completed at 2026-12-03 17:38:55.017247
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/kexec-rebooting-faster.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/kexec-rebooting-faster.asm.xml
+Completed at 2026-12-03 17:38:55.041438
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/keylime.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/keylime.asm.xml
+Completed at 2026-12-03 17:38:55.065289
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/klp.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/klp.asm.xml
+Completed at 2026-12-03 17:38:55.089876
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/logging-managing-system-logfiles.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/logging-managing-system-logfiles.asm.xml
+Completed at 2026-12-03 17:38:55.113550
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/lsm.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/lsm.asm.xml
+Completed at 2026-12-03 17:38:55.137293
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/memory-hot-plugging.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/memory-hot-plugging.asm.xml
+Completed at 2026-12-03 17:38:55.160563
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/migration-guide-sle16.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/migration-guide-sle16.asm.xml
+Completed at 2026-12-03 17:38:55.184307
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/network-interface-predictable-naming.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/network-interface-predictable-naming.asm.xml
+Completed at 2026-12-03 17:38:55.208288
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/networkmanager-nmcli.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/networkmanager-nmcli.asm.xml
+Completed at 2026-12-03 17:38:55.232923
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/ntp-time-synchronization.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/ntp-time-synchronization.asm.xml
+Completed at 2026-12-03 17:38:55.257064
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/openscap-system-hardening.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/openscap-system-hardening.asm.xml
+Completed at 2026-12-03 17:38:55.282089
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/packages-lifecycle.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/packages-lifecycle.asm.xml
+Completed at 2026-12-03 17:38:55.305836
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/pam.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/pam.asm.xml
+Completed at 2026-12-03 17:38:55.330042
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/performance-copilot-metrics.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/performance-copilot-metrics.asm.xml
+Completed at 2026-12-03 17:38:55.354033
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/pf-bb-config.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/pf-bb-config.asm.xml
+Completed at 2026-12-03 17:38:55.377958
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/podman.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/podman.asm.xml
+Completed at 2026-12-03 17:38:55.402327
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/rear-disaster-recovery.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/rear-disaster-recovery.asm.xml
+Completed at 2026-12-03 17:38:55.426558
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/rmt-installing-configuring.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/rmt-installing-configuring.asm.xml
+Completed at 2026-12-03 17:38:55.450603
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/rmt-mirroring-repositories.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/rmt-mirroring-repositories.asm.xml
+Completed at 2026-12-03 17:38:55.475450
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/rt-docker.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/rt-docker.asm.xml
+Completed at 2026-12-03 17:38:55.499571
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/rt-hardware-testing.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/rt-hardware-testing.asm.xml
+Completed at 2026-12-03 17:38:55.523500
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/rt-io-cpu-tuning.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/rt-io-cpu-tuning.asm.xml
+Completed at 2026-12-03 17:38:55.547040
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/rt-scheduling.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/rt-scheduling.asm.xml
+Completed at 2026-12-03 17:38:55.570796
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sap-initial-config.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sap-initial-config.asm.xml
+Completed at 2026-12-03 17:38:55.594245
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/saptune.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/saptune.asm.xml
+Completed at 2026-12-03 17:38:55.618647
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sle-minimal-vm.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sle-minimal-vm.asm.xml
+Completed at 2026-12-03 17:38:55.642727
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sle16-upgrade.asm.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sle16-upgrade.asm.xml
+Completed at 2026-12-03 17:38:55.666726
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sles-pxe-server-setup.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sles-pxe-server-setup.asm.xml
+Completed at 2026-12-03 17:38:55.690059
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sles-sap-about.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sles-sap-about.asm.xml
+Completed at 2026-12-03 17:38:55.713028
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sles-to-sap.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sles-to-sap.asm.xml
+Completed at 2026-12-03 17:38:55.735891
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/snapper-basic-concepts.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/snapper-basic-concepts.asm.xml
+Completed at 2026-12-03 17:38:55.759789
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/subnet-manager-configuring.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/subnet-manager-configuring.asm.xml
+Completed at 2026-12-03 17:38:55.783610
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sudo-configure-superuser-privileges.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sudo-configure-superuser-privileges.asm.xml
+Completed at 2026-12-03 17:38:55.806693
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/sudo-run-commands-as-superuser.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/sudo-run-commands-as-superuser.asm.xml
+Completed at 2026-12-03 17:38:55.829302
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/supportconfig.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/supportconfig.asm.xml
+Completed at 2026-12-03 17:38:55.851498
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/system-tuning.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/system-tuning.asm.xml
+Completed at 2026-12-03 17:38:55.873836
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/systemd-basics.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/systemd-basics.asm.xml
+Completed at 2026-12-03 17:38:55.896505
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/systemd-coredump.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/systemd-coredump.asm.xml
+Completed at 2026-12-03 17:38:55.919406
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/systemd-management.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/systemd-management.asm.xml
+Completed at 2026-12-03 17:38:55.941726
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/systemd-setting-up-service.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/systemd-setting-up-service.asm.xml
+Completed at 2026-12-03 17:38:55.964340
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/articles/systemd-timer-working-with.asm.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/articles/systemd-timer-working-with.asm.xml
+Completed at 2026-12-03 17:38:55.987177
+

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<!-- refers to legacy doc: <add github link to legacy doc piece, if applicable> -->
+<!-- point back to this document with a similar comment added to your legacy doc piece -->
+<!-- refer to README.md for file and id naming conventions -->
+<!-- metadata is dealt with on the assembly level -->
+<topic xml:id="task-getting-image"
+ role="task" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>Managing container images</title>
+    <meta name="maintainer" content="jsindelarova@suse.com" its:translate="no"/>
+    <abstract>
+      <para>
+        &cockpit; enables you to pull images from registries as an alternative
+        to pulling images using a container engine.
+      </para>
+    </abstract>
+  </info>
+  <xi:include href="../snippets/Micro-default-registries.xml"/>
+  <para>
+    In the <guimenu>Images</guimenu> view, you can download, update
+    or delete already pulled images. Each function is available through the
+    three-dot menu. After clicking the menu, there are the following options:
+  </para>
+<itemizedlist>
+  <listitem>
+    <para>
+      <guimenu>Download new image</guimenu>: How to proceed with downloading an image is
+      described in <xref linkend="getting-image-downloading"/>.
+    </para>
+  </listitem>
+  <listitem>
+    <para>
+      <guimenu>Pull all images</guimenu>: &cockpit; pulls new versions of the container
+      images you already downloaded.
+    </para>
+  </listitem>
+  <listitem>
+    <para>
+      <guimenu>Prune all unused images</guimenu>: All images that are not used by any
+      container will be removed.
+    </para>
+  </listitem>
+</itemizedlist>
+  <procedure xml:id="getting-image-downloading">
+    <title>Downloading a new image</title>
+    <step>
+      <para>
+       In the <menuchoice><guimenu>Podman containers</guimenu><guimenu>Images</guimenu></menuchoice> view, open the three-dot menu and select <guimenu>Download new image</guimenu>.
+      </para>
+    </step>
+    <step>
+      <para>
+        Select the <guimenu>Owner</guimenu> to define who can see the downloaded image. The <guimenu>System</guimenu> restricts the image visibility to users with administrative access. The image downloaded under the <guimenu>User</guimenu> owner is visible to the regular user and also to all other users with administrative access.
+      </para>
+    </step>
+    <step>
+      <para>
+        Choose a preferred image registry or proceed with <literal>All
+        registries</literal>.
+      </para>
+    </step>
+    <step>
+      <para>
+        Define the <guimenu>Tag</guimenu>. The default value is
+        <literal>latest</literal>.
+      </para>
+    </step>
+    <step>
+      <para>
+        Fill in the image name or description in the <guimenu>Search
+        for</guimenu> field to start the search.
+      </para>
+      <para>
+        Cockpit suggests possible images according to the entered name,
+        registry and tag.
+      </para>
+    </step>
+    <step>
+      <para>
+        Select the desired image and click <guimenu>Download</guimenu>.
+      </para>
+    </step>
+  </procedure>
+</topic>

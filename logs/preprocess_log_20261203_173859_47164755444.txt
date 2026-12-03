@@ -1,0 +1,180 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-php.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-php.xml
+Completed at 2026-12-03 17:38:59.001628
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-postgresql.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-postgresql.xml
+Completed at 2026-12-03 17:38:59.024962
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-python.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-python.xml
+Completed at 2026-12-03 17:38:59.047966
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-ruby.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-ruby.xml
+Completed at 2026-12-03 17:38:59.070707
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-rust.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-rust.xml
+Completed at 2026-12-03 17:38:59.093698
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-security.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-security.xml
+Completed at 2026-12-03 17:38:59.116827
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-smartmontools.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-smartmontools.xml
+Completed at 2026-12-03 17:38:59.139719
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-sudo.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-sudo.xml
+Completed at 2026-12-03 17:38:59.162656
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-timezone.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-timezone.xml
+Completed at 2026-12-03 17:38:59.185715
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-toolchain.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-toolchain.xml
+Completed at 2026-12-03 17:38:59.209016
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-types.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-types.xml
+Completed at 2026-12-03 17:38:59.232314
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-util-linux.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-util-linux.xml
+Completed at 2026-12-03 17:38:59.255250
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-valkey.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-valkey.xml
+Completed at 2026-12-03 17:38:59.277894
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-vim.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-vim.xml
+Completed at 2026-12-03 17:38:59.300597
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-virtualization.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-virtualization.xml
+Completed at 2026-12-03 17:38:59.323142
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-wireshark.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/packages-lifecycle-wireshark.xml
+Completed at 2026-12-03 17:38:59.345581
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/pam-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/pam-about.xml
+Completed at 2026-12-03 17:38:59.368048
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/pcp-overview.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/pcp-overview.xml
+Completed at 2026-12-03 17:38:59.390484
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/pf-bb-config-terminology.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/pf-bb-config-terminology.xml
+Completed at 2026-12-03 17:38:59.412871
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/podman-about-containers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/podman-about-containers.xml
+Completed at 2026-12-03 17:38:59.435324
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/podman-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/podman-about.xml
+Completed at 2026-12-03 17:38:59.457788
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/rear-what-is.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/rear-what-is.xml
+Completed at 2026-12-03 17:38:59.480361
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/rt-docker-introduction.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/rt-docker-introduction.xml
+Completed at 2026-12-03 17:38:59.502772
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/rt-hardware-testing-concept.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/rt-hardware-testing-concept.xml
+Completed at 2026-12-03 17:38:59.525288
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/rt-io-cpu-tuning-concept-io-scheduling.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/rt-io-cpu-tuning-concept-io-scheduling.xml
+Completed at 2026-12-03 17:38:59.547861
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/rt-io-cpu-tuning-cpu-shielding.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/rt-io-cpu-tuning-cpu-shielding.xml
+Completed at 2026-12-03 17:38:59.570324
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/rt-scheduling-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/rt-scheduling-about.xml
+Completed at 2026-12-03 17:38:59.592820
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sap-config-overview.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sap-config-overview.xml
+Completed at 2026-12-03 17:38:59.615939
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sap-for-ansible-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sap-for-ansible-intro.xml
+Completed at 2026-12-03 17:38:59.638663
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sap-verify-saptune.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sap-verify-saptune.xml
+Completed at 2026-12-03 17:38:59.661349
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sap-verify-selinux.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sap-verify-selinux.xml
+Completed at 2026-12-03 17:38:59.684153
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-administration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-administration.xml
+Completed at 2026-12-03 17:38:59.706841
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-audit-log.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-audit-log.xml
+Completed at 2026-12-03 17:38:59.729839
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-benefits.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-benefits.xml
+Completed at 2026-12-03 17:38:59.752836
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-booleans.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-booleans.xml
+Completed at 2026-12-03 17:38:59.775903
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-context.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-context.xml
+Completed at 2026-12-03 17:38:59.799074
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-logs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-logs.xml
+Completed at 2026-12-03 17:38:59.822011
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-modes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-modes.xml
+Completed at 2026-12-03 17:38:59.844901
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-policy-targeted.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-policy-targeted.xml
+Completed at 2026-12-03 17:38:59.867827
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-policy.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-policy.xml
+Completed at 2026-12-03 17:38:59.890785
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-rules.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-rules.xml
+Completed at 2026-12-03 17:38:59.914514
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-sap-about.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-sap-about.xml
+Completed at 2026-12-03 17:38:59.938180
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux-sap-support.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux-sap-support.xml
+Completed at 2026-12-03 17:38:59.961161
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/selinux_about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/selinux_about.xml
+Completed at 2026-12-03 17:38:59.984835
+

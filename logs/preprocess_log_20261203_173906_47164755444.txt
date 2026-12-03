@@ -1,0 +1,173 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resource-agent.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resource-agent.xml
+Completed at 2026-12-03 17:39:06.010173
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-clones.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-clones.xml
+Completed at 2026-12-03 17:39:06.037029
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-colocation-constraints.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-colocation-constraints.xml
+Completed at 2026-12-03 17:39:06.059467
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-groups.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-groups.xml
+Completed at 2026-12-03 17:39:06.081602
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-location-constraints.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-location-constraints.xml
+Completed at 2026-12-03 17:39:06.104710
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-order-constraints.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-order-constraints.xml
+Completed at 2026-12-03 17:39:06.128119
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-primitives.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resources-primitives.xml
+Completed at 2026-12-03 17:39:06.151708
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-resources.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-resources.xml
+Completed at 2026-12-03 17:39:06.175267
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/ha-watchdog.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/ha-watchdog.xml
+Completed at 2026-12-03 17:39:06.198642
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/helm-chart-overrides-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/helm-chart-overrides-intro.xml
+Completed at 2026-12-03 17:39:06.221700
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/observability-warning-262.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/observability-warning-262.xml
+Completed at 2026-12-03 17:39:06.245138
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/openwebui-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/openwebui-intro.xml
+Completed at 2026-12-03 17:39:06.268256
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/openwebui-knowledgebase-warning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/openwebui-knowledgebase-warning.xml
+Completed at 2026-12-03 17:39:06.291429
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/openwebui-requirement-admin-privileges.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/openwebui-requirement-admin-privileges.xml
+Completed at 2026-12-03 17:39:06.314734
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/openwebui-tip-default-model.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/openwebui-tip-default-model.xml
+Completed at 2026-12-03 17:39:06.337823
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/openwebui-tip-multiple-models.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/openwebui-tip-multiple-models.xml
+Completed at 2026-12-03 17:39:06.361500
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/openwebui-user-roles-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/openwebui-user-roles-intro.xml
+Completed at 2026-12-03 17:39:06.384886
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/requirement-root-or-sudo-privileges.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/requirement-root-or-sudo-privileges.xml
+Completed at 2026-12-03 17:39:06.407912
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/tls-certificates-introduction.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/tls-certificates-introduction.xml
+Completed at 2026-12-03 17:39:06.431226
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/tls-certificates-issuing-common-steps.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/tls-certificates-issuing-common-steps.xml
+Completed at 2026-12-03 17:39:06.455893
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/unsafe-cache-mode-warning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/unsafe-cache-mode-warning.xml
+Completed at 2026-12-03 17:39:06.479608
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/virt-components-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/virt-components-intro.xml
+Completed at 2026-12-03 17:39:06.503029
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/snippets/vxlan-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/snippets/vxlan-intro.xml
+Completed at 2026-12-03 17:39:06.526229
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/GNOME-settings-customize.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/GNOME-settings-customize.xml
+Completed at 2026-12-03 17:39:06.550480
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/GNOME-working-with-desktop-first-steps.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/GNOME-working-with-desktop-first-steps.xml
+Completed at 2026-12-03 17:39:06.574056
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/GNOME-working-with-desktop.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/GNOME-working-with-desktop.xml
+Completed at 2026-12-03 17:39:06.598248
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/NVIDIA-Jetson-firmware.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/NVIDIA-Jetson-firmware.xml
+Completed at 2026-12-03 17:39:06.621579
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/NVIDIA-Jetson-kmp.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/NVIDIA-Jetson-kmp.xml
+Completed at 2026-12-03 17:39:06.644625
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/NVIDIA-Jetson-libs.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/NVIDIA-Jetson-libs.xml
+Completed at 2026-12-03 17:39:06.667856
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/RT-shielding-running-services.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/RT-shielding-running-services.xml
+Completed at 2026-12-03 17:39:06.691100
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/RT-shielding-setting-up-shield.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/RT-shielding-setting-up-shield.xml
+Completed at 2026-12-03 17:39:06.714668
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/activating-multipath-agama-installation.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/activating-multipath-agama-installation.xml
+Completed at 2026-12-03 17:39:06.738847
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/active-directory-joining-domain.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/active-directory-joining-domain.xml
+Completed at 2026-12-03 17:39:06.762239
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/active-directory-login.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/active-directory-login.xml
+Completed at 2026-12-03 17:39:06.785212
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/active-directory-preparation.xml
+Protected 3 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/active-directory-preparation.xml
+Completed at 2026-12-03 17:39:06.808685
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/alp-expanding-encrypted-images.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/alp-expanding-encrypted-images.xml
+Completed at 2026-12-03 17:39:06.831823
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/apache-tomcat-getting-started.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/apache-tomcat-getting-started.xml
+Completed at 2026-12-03 17:39:06.854646
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cgroups-resources-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cgroups-resources-configuration.xml
+Completed at 2026-12-03 17:39:06.877720
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cgroups-setting-tasksmax.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cgroups-setting-tasksmax.xml
+Completed at 2026-12-03 17:39:06.900813
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-adding-2fa.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-adding-2fa.xml
+Completed at 2026-12-03 17:39:06.923317
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-adding-containers-pods.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-adding-containers-pods.xml
+Completed at 2026-12-03 17:39:06.945901
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-allow-rootlogin.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-allow-rootlogin.xml
+Completed at 2026-12-03 17:39:06.972611
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/cockpit-configuring-servers.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/cockpit-configuring-servers.xml
+Completed at 2026-12-03 17:39:06.995530
+

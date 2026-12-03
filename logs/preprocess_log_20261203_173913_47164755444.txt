@@ -1,0 +1,176 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-audit2allow.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-audit2allow.xml
+Completed at 2026-12-03 17:39:13.024772
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-creating-custom-module.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-creating-custom-module.xml
+Completed at 2026-12-03 17:39:13.047998
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-enable-disable.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-enable-disable.xml
+Completed at 2026-12-03 17:39:13.070357
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-minimum-policy.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-minimum-policy.xml
+Completed at 2026-12-03 17:39:13.092751
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-modifying-context.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-modifying-context.xml
+Completed at 2026-12-03 17:39:13.115106
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-modifying-port.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-modifying-port.xml
+Completed at 2026-12-03 17:39:13.137570
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-packages.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-packages.xml
+Completed at 2026-12-03 17:39:13.159795
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-permissive-domains.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-permissive-domains.xml
+Completed at 2026-12-03 17:39:13.182052
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-relabeling.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-relabeling.xml
+Completed at 2026-12-03 17:39:13.204203
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-resolving-access-violations.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-resolving-access-violations.xml
+Completed at 2026-12-03 17:39:13.226283
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-switching-to-enforcing-mode.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-switching-to-enforcing-mode.xml
+Completed at 2026-12-03 17:39:13.248692
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-troubleshooting.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-sap-troubleshooting.xml
+Completed at 2026-12-03 17:39:13.271257
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-search-audit-log.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-search-audit-log.xml
+Completed at 2026-12-03 17:39:13.293762
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-switching-modes.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-switching-modes.xml
+Completed at 2026-12-03 17:39:13.317058
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-troubleshooting-basics.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-troubleshooting-basics.xml
+Completed at 2026-12-03 17:39:13.340150
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-troubleshooting.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-troubleshooting.xml
+Completed at 2026-12-03 17:39:13.363102
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-verification.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-verification.xml
+Completed at 2026-12-03 17:39:13.387003
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-working-booleans.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-working-booleans.xml
+Completed at 2026-12-03 17:39:13.410798
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/selinux-working-with-modules.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/selinux-working-with-modules.xml
+Completed at 2026-12-03 17:39:13.433833
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/setroubleshoot-running-analysis.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/setroubleshoot-running-analysis.xml
+Completed at 2026-12-03 17:39:13.456647
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sle16-upgrade-finish.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sle16-upgrade-finish.xml
+Completed at 2026-12-03 17:39:13.479536
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sle16-upgrade-perform.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sle16-upgrade-perform.xml
+Completed at 2026-12-03 17:39:13.502149
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sle16-upgrade-prepare.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sle16-upgrade-prepare.xml
+Completed at 2026-12-03 17:39:13.525543
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-configure-dns.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-configure-dns.xml
+Completed at 2026-12-03 17:39:13.548552
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-configure-grub2.xml
+Protected 2 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-configure-grub2.xml
+Completed at 2026-12-03 17:39:13.571865
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-configure-ntp.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-configure-ntp.xml
+Completed at 2026-12-03 17:39:13.595039
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-dhcp-dnsmasq.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-dhcp-dnsmasq.xml
+Completed at 2026-12-03 17:39:13.618058
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-dhcp-isc.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-dhcp-isc.xml
+Completed at 2026-12-03 17:39:13.640984
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-dhcp-kea.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-dhcp-kea.xml
+Completed at 2026-12-03 17:39:13.664037
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-http-nginx.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-http-nginx.xml
+Completed at 2026-12-03 17:39:13.687110
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-install-components.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-install-components.xml
+Completed at 2026-12-03 17:39:13.710124
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-ipv6-router.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-ipv6-router.xml
+Completed at 2026-12-03 17:39:13.732736
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-netboot-directories-uefi-secure-boot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-netboot-directories-uefi-secure-boot.xml
+Completed at 2026-12-03 17:39:13.755707
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-prepare-installer.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-prepare-installer.xml
+Completed at 2026-12-03 17:39:13.778940
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-prepare-network.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-prepare-network.xml
+Completed at 2026-12-03 17:39:13.802082
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-tftp.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-tftp.xml
+Completed at 2026-12-03 17:39:13.824823
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-validate.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-pxe-server-validate.xml
+Completed at 2026-12-03 17:39:13.847834
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sles-to-sap.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sles-to-sap.xml
+Completed at 2026-12-03 17:39:13.870148
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sudo-change-pw-timeout.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sudo-change-pw-timeout.xml
+Completed at 2026-12-03 17:39:13.892027
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sudo-creating-custom-configuration.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sudo-creating-custom-configuration.xml
+Completed at 2026-12-03 17:39:13.914884
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sudo-run-command.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sudo-run-command.xml
+Completed at 2026-12-03 17:39:13.938838
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sudo-start-shell-as-root.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sudo-start-shell-as-root.xml
+Completed at 2026-12-03 17:39:13.961874
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/tasks/sudo-troubleshoot.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/tasks/sudo-troubleshoot.xml
+Completed at 2026-12-03 17:39:13.985150
+

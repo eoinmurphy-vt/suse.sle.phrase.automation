@@ -1,0 +1,170 @@
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/setroubleshoot-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/setroubleshoot-about.xml
+Completed at 2026-12-03 17:39:00.008265
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sle16-upgrade-distribution-migration-system.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sle16-upgrade-distribution-migration-system.xml
+Completed at 2026-12-03 17:39:00.031474
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sle16-upgrade-lifecycle.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sle16-upgrade-lifecycle.xml
+Completed at 2026-12-03 17:39:00.055132
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sles-pxe-server-introduction.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sles-pxe-server-introduction.xml
+Completed at 2026-12-03 17:39:00.078916
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-about-deployment.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-about-deployment.xml
+Completed at 2026-12-03 17:39:00.102536
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-about-ha.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-about-ha.xml
+Completed at 2026-12-03 17:39:00.125684
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-about-trento.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-about-trento.xml
+Completed at 2026-12-03 17:39:00.148603
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-what-is.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sles-sap-what-is.xml
+Completed at 2026-12-03 17:39:00.172135
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/snapper-about-snapshots.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/snapper-about-snapshots.xml
+Completed at 2026-12-03 17:39:00.196426
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/snapper-basic-concept.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/snapper-basic-concept.xml
+Completed at 2026-12-03 17:39:00.219895
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/snapper-default-setup.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/snapper-default-setup.xml
+Completed at 2026-12-03 17:39:00.243505
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/snapper-snapshot-cleanup.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/snapper-snapshot-cleanup.xml
+Completed at 2026-12-03 17:39:00.267249
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/snapper-snapshot-types.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/snapper-snapshot-types.xml
+Completed at 2026-12-03 17:39:00.291081
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/snapshots.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/snapshots.xml
+Completed at 2026-12-03 17:39:00.314310
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sudo-concept.xml
+Protected 3 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sudo-concept.xml
+Completed at 2026-12-03 17:39:00.338365
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/sudo-configuration-intro.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/sudo-configuration-intro.xml
+Completed at 2026-12-03 17:39:00.362302
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/supportconfig-overview.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/supportconfig-overview.xml
+Completed at 2026-12-03 17:39:00.386362
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/system-tuning.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/system-tuning.xml
+Completed at 2026-12-03 17:39:00.410937
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-as-regular-user.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-as-regular-user.xml
+Completed at 2026-12-03 17:39:00.436623
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-best-practices.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-best-practices.xml
+Completed at 2026-12-03 17:39:00.460563
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-boot-process.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-boot-process.xml
+Completed at 2026-12-03 17:39:00.484783
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-coredump-usage.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-coredump-usage.xml
+Completed at 2026-12-03 17:39:00.509145
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-logging.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-logging.xml
+Completed at 2026-12-03 17:39:00.532548
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-manage-best-practices.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-manage-best-practices.xml
+Completed at 2026-12-03 17:39:00.556148
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-securing.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-securing.xml
+Completed at 2026-12-03 17:39:00.580064
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-targets.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-targets.xml
+Completed at 2026-12-03 17:39:00.604177
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-timer-concept.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-timer-concept.xml
+Completed at 2026-12-03 17:39:00.628482
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-unit-dependencies.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-unit-dependencies.xml
+Completed at 2026-12-03 17:39:00.651876
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemd-unit-file.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemd-unit-file.xml
+Completed at 2026-12-03 17:39:00.675705
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/systemsupport-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/systemsupport-about.xml
+Completed at 2026-12-03 17:39:00.698932
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/targetcli-iscsiadm-iscsi.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/targetcli-iscsiadm-iscsi.xml
+Completed at 2026-12-03 17:39:00.722201
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/transactional-update.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/transactional-update.xml
+Completed at 2026-12-03 17:39:00.745498
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/types-of-systemd-unit-files.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/types-of-systemd-unit-files.xml
+Completed at 2026-12-03 17:39:00.768750
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/ulp-package-files.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/ulp-package-files.xml
+Completed at 2026-12-03 17:39:00.791834
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/understanding-agama-installation-profiles.xml
+Protected 1 entity reference(s) in attribute values
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/understanding-agama-installation-profiles.xml
+Completed at 2026-12-03 17:39:00.815142
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/valkey-about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/valkey-about.xml
+Completed at 2026-12-03 17:39:00.838682
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/vhostmd_about.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/vhostmd_about.xml
+Completed at 2026-12-03 17:39:00.862068
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/vhostmd_data_format.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/vhostmd_data_format.xml
+Completed at 2026-12-03 17:39:00.885831
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/virtual-disk-cache.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/virtual-disk-cache.xml
+Completed at 2026-12-03 17:39:00.909433
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/virtualization.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/virtualization.xml
+Completed at 2026-12-03 17:39:00.933554
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/vm-host-ip-sysctl-settings.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/vm-host-ip-sysctl-settings.xml
+Completed at 2026-12-03 17:39:00.957351
+
+Starting preprocess: source/DC-SLES-ppc-agama-based-installation/concepts/vm-host-network-setup.xml
+Saved processed file → processed/DC-SLES-ppc-agama-based-installation/concepts/vm-host-network-setup.xml
+Completed at 2026-12-03 17:39:00.981167
+

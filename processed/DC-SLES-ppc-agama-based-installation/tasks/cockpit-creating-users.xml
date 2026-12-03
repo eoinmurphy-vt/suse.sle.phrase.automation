@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<!-- refers to legacy doc: <add github link to legacy doc piece, if applicable> -->
+<!-- point back to this document with a similar comment added to your legacy doc piece -->
+<!-- refer to README.md for file and id naming conventions -->
+<!-- metadata is dealt with on the assembly level -->
+<topic xml:id="task-creating-users-cockpit"
+ role="task" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>Creating user accounts using &cockpit;</title>
+    <meta name="maintainer" content="jsindelarova@suse.com" its:translate="no"/>
+    <abstract>
+      <para>
+        &cockpit; enables you to add users to a running system and assign
+        system administrator privileges to accounts.
+      </para>
+    </abstract>
+  </info>
+  <para>
+    To add a new user to the system, proceed as follows:
+  </para>
+  <procedure>
+    <step>
+      <para>
+        Navigate to the <guimenu>Accounts</guimenu> page.
+      </para>
+    </step>
+    <step>
+      <para>
+        Click <guimenu>Create new account</guimenu> to open the window that
+        enables you to add a new user.
+      </para>
+    </step>
+    <step>
+      <para>
+        Fill in the user account details. You can assign a different home directory to the user in the <guimenu>Home directory</guimenu> text box. If you do not specify a directory, the standard <filename>/home/<replaceable>USERNAME</replaceable></filename> path is used. 
+      </para>
+      <para>
+        If you select <guimenu>Disallow password authentication</guimenu>, the user will have to use an authentication method other than filling in a password, for example, an SSH login.
+      </para>
+    </step>
+    <step>
+      <para>
+        Click <guimenu>Create</guimenu> to confirm the account.
+      </para>
+    </step>
+    <step>
+      <para>
+        To add an SSH key to
+        the account, you need to modify the account as described in
+        <xref linkend="task-modifying-user-accounts"/>.
+      </para>
+    </step>
+  </procedure>
+</topic>
