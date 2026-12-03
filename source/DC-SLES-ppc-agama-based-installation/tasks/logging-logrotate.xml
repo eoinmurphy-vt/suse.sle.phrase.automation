@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This file originates from the project https://github.com/openSUSE/doc-kit -->
+<!-- This file can be edited downstream. -->
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<!-- refers to legacy doc: <add github link to legacy doc piece, if applicable> -->
+<!-- point back to this document with a similar comment added to your legacy doc piece -->
+<!-- refer to README.md for file and id naming conventions -->
+<!-- metadata is dealt with on the assembly level -->
+<topic xml:id="logging-logrotate"
+ role="task" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <title>Controlling log file growth with <command>logrotate</command></title>
+    <!-- can be changed via merge
+      in the assembly -->
+    <!-- add author's e-mail -->
+    <meta name="maintainer" content="souvik.sarkar@suse.com" its:translate="no"/>
+    <abstract>
+      <!-- can be changed via merge in the assembly -->
+      <para>
+        Log files under <filename>/var/log</filename> grow daily and can
+        quickly become large. <command>logrotate</command> is a tool that
+        helps you manage log files and their growth. It allows automatic
+        rotation, removal, compression and mailing of log files. Log files
+        can be handled periodically (daily, weekly or monthly) or when
+        exceeding a particular size.
+      </para>
+    </abstract>
+  </info>
+  <para>
+    <command>logrotate</command> is usually run daily by &systemd;, and thus
+    usually modifies log files only once a day. However, exceptions occur when
+    a log file is modified because of its size, if <command>logrotate</command>
+    is run multiple times a day or if <option>--force</option> is enabled.
+    View the <filename>/var/lib/misc/logrotate.status</filename> file to find
+    out when a particular file was last rotated.
+  </para>
+  <para>
+    <command>logrotate</command> can be configured to suit your needs. For
+    details, see <xref linkend="logging-logrotate-configuration"/>.
+  </para>
+  <para>
+    To test your configuration without rotating anything, run
+    <command>logrotate</command> in debug mode, pointing it at whichever
+    configuration file is in effect
+    (<filename>/etc/logrotate.conf</filename> if you have created it, or the
+    shipped default otherwise, see
+    <xref linkend="logging-logrotate-configuration"/>):
+  </para>
+<screen>&prompt.sudo;logrotate -d /usr/etc/logrotate.conf</screen>
+  <para>
+    To rotate logs immediately, for example, right after changing a
+    configuration file, use <option>--force</option> with the same path:
+  </para>
+<screen>&prompt.sudo;logrotate --force /usr/etc/logrotate.conf</screen>
+  <important>
+    <title>logrotate does not manage the journal</title>
+    <para>
+      <command>logrotate</command> only rotates the plain-text files under
+      <filename>/var/log</filename>. The journal binary storage in
+      <filename>/var/log/journal/</filename> is unaffected by it and, unless
+      you have set a limit in a <filename>journald.conf.d</filename>
+      drop-in, is only capped by the built-in &systemd; default (a percentage
+      of the file system it resides on).
+    </para>
+  </important>
+  <para>
+    Check the current journal disk usage and trim it manually if needed with:
+  </para>
+<screen>&prompt.sudo;journalctl --disk-usage
+&prompt.sudo;journalctl --vacuum-size=500M</screen>
+  <para>
+    <literal>--vacuum-time=<replaceable>TIME</replaceable></literal> (for
+    example, <literal>--vacuum-time=2weeks</literal>) and
+    <literal>--vacuum-files=<replaceable>COUNT</replaceable></literal> work
+    the same way, removing the oldest archived journal files until the given
+    age or file count is reached.
+  </para>
+</topic>

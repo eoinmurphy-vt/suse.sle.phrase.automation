@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This file originates from the project https://github.com/openSUSE/doc-kit -->
+<!-- This file can be edited downstream. -->
+<!DOCTYPE topic
+[
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<!-- refers to legacy doc: <add github link to legacy doc piece, if applicable> -->
+<!-- point back to this document with a similar comment added to your legacy doc piece -->
+<!-- refer to README.md for file and id naming conventions -->
+<!-- metadata is dealt with on the assembly level -->
+<topic xml:id="sle16-upgrade-lifecycle"
+ role="concept" xml:lang="en"
+ xmlns="http://docbook.org/ns/docbook" version="5.2"
+ xmlns:its="http://www.w3.org/2005/11/its"
+ xmlns:xi="http://www.w3.org/2001/XInclude"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:trans="http://docbook.org/ns/transclusion">
+  <info>
+    <!-- can be changed via merge in the assembly -->
+    <title>&productname; lifecycle</title>
+    <!--add author's email address-->
+    <meta name="maintainer" content="cwickert@suse.com" its:translate="no"/>
+    <abstract><!-- can be changed via merge in the assembly -->
+      <para>
+        This section explains the &productname; lifecycle and when you have to upgrade. Whether it
+        is better to upgrade or perform a fresh installation depends on your specific scenario.
+      </para>
+    </abstract>
+  </info>
+  <section xml:id="sle16-product-lifecycle">
+    <title>Product lifecycle</title>
+    <para>
+      &productname; 16 uses minor versions like 16.0 and 16.1 to add new features or functionality
+      that remain backward-compatible. Minor releases are scheduled annually and always in
+      November. Each minor version has 24 months of general support, giving you 12 months overlap
+      with the next minor version. The last minor version, 16.6, will have 48 months of general
+      support to complete a 10-year lifecycle in November 2035.
+      <phrase os="sles;sleha">Additional Long Term Support (LTS) is available for 3 years for all minor
+      versions.</phrase>
+      <phrase os="sles4sap">&productname; includes additional Long Term Support (LTS) for 3 years
+      for all minor releases, giving you a total of 5 years overlap with the next minor version.
+      </phrase>
+    </para>
+    <para>
+      For more information, refer to the product lifecycle support policies page at <link
+      xlink:href="https://www.suse.com/support/policy-products/"/>. For exact lifecycle dates, refer
+      to <link xlink:href="https://www.suse.com/lifecycle"/>.
+    </para>
+    </section>
+  <section xml:id="sle16-upgrade-vs-installation">
+    <title>Upgrading versus fresh installation</title>
+    <para>
+      Upgrades between two major versions of &productname; are supported by &suse;.
+      Whether it is better to upgrade or perform a fresh installation depends on your specific
+      scenario. While upgrades involve less work, fresh installations ensure you benefit from all
+      the new features of a release, such as disk layout changes, specific file system features, and
+      other improvements. To get the most out of your system, &suse; therefore recommends fresh
+      installations in most scenarios.
+    </para>
+    <para>
+      In both cases&mdash;an upgrade and a fresh installation&mdash;customers
+      need to check if system settings and default values still fit their
+      requirements.
+    </para>
+  </section>
+</topic>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="https://cdn.docbook.org/schema/5.2/rng/assemblyxi.rnc"
+            type="application/relax-ng-compact-syntax"?>
+<!DOCTYPE assembly
+[
+    <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<assembly version="5.2" xml:lang="en"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          xmlns:trans="http://docbook.org/ns/transclusion"
+          xmlns:its="http://www.w3.org/2005/11/its"
+          xmlns="http://docbook.org/ns/docbook">
+<!-- R E S O U R C E S -->
+ <resources>
+   <resource href="../references/virtualization-support.xml" xml:id="_reference-virtualization-support"/>
+   <resource href="../glues/virtualization-more-info.xml" xml:id="_glue-virtualization-more-info"/>
+   <resource href="../common/legal.xml" xml:id="_legal">
+     <description>Legal Notice</description>
+   </resource>
+   <resource href="../common/license_gfdl1.2.xml" xml:id="_gfdl">
+     <description>GNU Free Documentation License</description>
+   </resource>
+ </resources>
+ <!-- S T R U C T U R E -->
+ <structure renderas="article" xml:id="virtualization" xml:lang="en">
+   <merge>
+     <title>Virtualization Support in &productname;</title>
+     <revhistory xml:id="rh-virtualization">
+      <revision><date>2026-10-05</date>
+          <revdescription>
+            <para>
+              Revised abstract
+            </para>
+          </revdescription>
+        </revision>
+      <revision>
+       <date>2026-09-17</date>
+       <revdescription>
+        <para>
+         Extended the &power; &kvm; support statement to &sles4sap;: &kvm; on &power; is
+         supported on the same terms in &sles4sap; as in &sls;.
+        </para>
+        <para>
+         Added that this support statement does not cover running SAP workloads inside a
+         &kvm; guest on &power;.
+        </para>
+       </revdescription>
+      </revision>
+      <revision>
+       <date>2026-09-10</date>
+       <revdescription>
+        <para>
+         Updated the &power; architecture support statement, replacing the previous statement
+         that running &kvm; on &power; was not supported: &kvm; is supported inside a PowerVM
+         logical partition (LPAR) on Power10 or later systems.
+        </para>
+        <para>
+         Added the minimum firmware and Hardware Management Console (HMC) levels required to
+         run &kvm; inside a PowerVM LPAR, and a link to the IBM documentation for the full
+         enablement procedure.
+        </para>
+       </revdescription>
+      </revision>
+      <revision>
+       <date>2026-08-20</date>
+       <revdescription>
+        <para>
+         &sls; 16.0 is listed as a fully supported (L3) guest operating system using the same
+         product name as the &sls; 15 service pack listings.
+        </para>
+        <para>
+         &sles4sap; is listed explicitly as a fully supported (L3) guest operating system, with
+         the same support as &sls;.
+        </para>
+        <para>
+         The Oracle VM Server 3.X link in the third-party host environments list points to the
+         official Oracle VM 3.4 downloads page, not to VirtualBox.
+        </para>
+       </revdescription>
+      </revision>
+      <revision>
+       <date>2026-08-13</date>
+       <revdescription>
+        <para>
+         The list of &redhat; and &centos; version combinations supported under &sliberty; is
+         provided in the Introduction section of the guide for your &sliberty; version, not on
+         the &sliberty; documentation landing page itself.
+        </para>
+        <para>
+         The Virtual Machine Driver Pack (VMDP) documentation link points to
+         <link xlink:href="https://documentation.suse.com/sle-vmdp/"/>. See
+         <xref linkend="virt-support-guests"/> for the current list of supported Windows Server
+         versions.
+        </para>
+       </revdescription>
+      </revision>
+      <revision>
+       <date>2026-07-22</date>
+       <revdescription>
+        <para>
+         Clarified that the guest VM restrictions apply specifically to AMD SEV-SNP confidential
+         computing VMs, not standard VMs, and retitled the section accordingly.
+        </para>
+       </revdescription>
+      </revision>
+      <revision>
+       <date>2026-04-15</date>
+       <revdescription>
+        <para>
+         Added SUSE Linux 16.O as supported host and guest operating systems.
+        </para>
+       </revdescription>
+      </revision>
+      <revision>
+       <date>2026-04-15</date>
+       <revdescription>
+        <para>
+         Revised the supported hosts of SLES 16: a SLE 12 SP5 host can install a SLES 16 guest only
+         using virt-manager.
+        </para>
+       </revdescription>
+      </revision>
+       <revision><date>2026-04-01</date>
+       <revdescription>
+         <para>
+           Added SUSE Virtualization (Harvester) as a supported KVM host; added SLES 16.0 as a supported guest.
+         </para>
+       </revdescription>
+       </revision>
+       <revision><date>2025-11-27</date>
+       <revdescription>
+         <para>
+           Initial version
+         </para>
+       </revdescription>
+       </revision>
+     </revhistory>
+
+    <!-- Maintainer-->
+    <meta name="maintainer" content="souvik.sarkar@suse.com" its:translate="no"/>
+
+    <!-- Series-->
+    <meta name="series" its:translate="no">Products &amp; Solutions</meta>
+
+
+    <!-- Task -->
+    <meta name="task" its:translate="no">
+      <phrase>Virtualization</phrase>
+    </meta>
+
+    <!-- Docmanager -->
+    <dm:docmanager xmlns:dm="urn:x-suse:ns:docmanager">
+      <dm:bugtracker>
+        <dm:url>https://bugzilla.suse.com/enter_bug.cgi</dm:url>
+        <dm:component>Documentation</dm:component>
+        <dm:product>SUSE Linux Enterprise Server &productnumber;</dm:product>
+        <dm:assignee>souvik.sarkar@suse.com</dm:assignee>
+      </dm:bugtracker>
+      <dm:translation>yes</dm:translation>
+    </dm:docmanager>
+
+    <!-- Architecture -->
+    <meta name="architecture">
+        <phrase>&x86-64;</phrase>
+        <phrase>&power;</phrase>
+        <phrase>&aarch64;</phrase>
+        <phrase>&ibm;</phrase>
+      </meta>
+
+    <!-- Productname & Version -->
+    <meta name="productname" its:translate="no">
+      <productname version="&productnumber;" os="sles;sles4sap">&productname;</productname>
+    </meta>
+
+    <!-- Social Media -->
+    <meta name="title" its:translate="yes">&kvm; Virtualization Support in &productname;</meta>
+    <meta name="social-descr" its:translate="yes">&kvm; virtualization support and limits in &productname;</meta>
+
+    <!-- Search -->
+    <meta name="description" its:translate="yes">Supported &kvm; virtualization architectures, limits, features and guest operating systems in &productname;</meta>
+
+      <abstract>
+        <para>KVM virtualization support in &productname; defines supported hardware architectures, hypervisor limits and compatible guest operating systems. By establishing clear hardware requirements and feature support matrices across x86_64, AArch64, IBM Z and POWER platforms, &productname; enables enterprise consolidation, optimized resource utilization and high-performance virtual machine deployment without compromising system stability.</para>
+<para><emphasis role="bold">Prerequisites</emphasis></para>
+<itemizedlist>
+<listitem>
+<para>Hardware virtualization support (AMD-V, Intel VT-x, Armv8-A or Power10+) enabled in BIOS or firmware</para>
+</listitem>
+<listitem>
+<para>Basic knowledge of Linux system administration and virtualization concepts</para>
+</listitem>
+</itemizedlist>
+      </abstract>
+    </merge>
+    <module resourceref="_reference-virtualization-support" renderas="section"/>
+    <module resourceref="_glue-virtualization-more-info"/>
+    <module resourceref="_legal"/>
+    <module resourceref="_gfdl">
+      <output renderas="appendix"/>
+    </module>
+  </structure>
+</assembly>

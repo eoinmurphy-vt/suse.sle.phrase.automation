@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="https://cdn.docbook.org/schema/5.2/rng/assemblyxi.rnc"
+            type="application/relax-ng-compact-syntax"?>
+<!DOCTYPE assembly
+[
+    <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+    %entities;
+]>
+<assembly version="5.2" xml:lang="en"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          xmlns:trans="http://docbook.org/ns/transclusion"
+          xmlns:its="http://www.w3.org/2005/11/its"
+          xmlns="http://docbook.org/ns/docbook">
+<!-- R E S O U R C E S -->
+  <resources> <resource href="../concepts/about-fqdn.xml" xml:id="_about-fqdn"/>
+        <resource href="../tasks/fqdn-troubleshooting.xml" xml:id="_fqdn-troubleshooting"/>
+        <resource href="../references/configure-fqdn.xml" xml:id="_configure-fqdn"/>
+          <resource href="../glues/more-info-fqdn.xml" xml:id="_more-info-fqdn"/>
+               <resource href="../common/legal.xml" xml:id="_legal"/>
+    <resource href="../common/license_gfdl1.2.xml" xml:id="_gfdl"/>
+  </resources>
+<!-- S T R U C T U R E -->
+  <structure renderas="article" xml:id="fqdn" xml:lang="en">
+    <merge>
+      <title>Understanding and Configuring FQDNs</title>
+      <revhistory xml:id="rh-ansible">
+         <revision><date>2026-10-05</date>
+          <revdescription>
+            <para>
+              Revised abstract
+            </para>
+          </revdescription>
+        </revision>
+        <revision><date>2026-01-12</date>
+          <revdescription>
+            <para>
+              Initial version
+            </para>
+          </revdescription>
+        </revision>
+      </revhistory>
+
+      <!-- Maintainer-->
+      <meta name="maintainer" content="amrita.sathivel@suse.com" its:translate="no"/>
+
+      <!-- Series-->
+      <meta name="series" its:translate="no">Smart Docs</meta>
+
+      <!-- Task -->
+      <meta name="task" its:translate="no">
+        <phrase>Administration</phrase>
+        <phrase>Configuration</phrase>
+        <phrase>Security</phrase>
+      </meta>
+
+      <!-- Docmanager -->
+      <dm:docmanager xmlns:dm="urn:x-suse:ns:docmanager">
+        <dm:bugtracker>
+          <dm:url>https://bugzilla.suse.com/enter_bug.cgi</dm:url>
+          <dm:component>Documentation</dm:component>
+          <dm:product>SUSE Linux Enterprise Server &productnumber;</dm:product>
+          <dm:assignee>amrita.sakthivel@suse.com</dm:assignee>
+        </dm:bugtracker>
+        <dm:translation>yes</dm:translation>
+      </dm:docmanager>
+
+      <!-- Architecture -->
+      <meta name="architecture">        
+        <phrase os="sles;sles4sap">&ppc64le;</phrase>
+        <phrase os="sles;sles4sap">&x86-64;</phrase>
+        <phrase os="sles;sles4sap">&zseries;</phrase>
+        <phrase os="sles;sles4sap;sles4nvidia">&aarch64;</phrase>
+      </meta>
+
+      <!-- Productname & Version -->
+      <meta name="productname" its:translate="no">
+        <productname version="&productnumber;" os="sles;sles4sap;sles4nvidia">&productname;</productname>
+      </meta>
+
+      <!-- Social Media -->
+      <meta name="title" its:translate="yes">Configure FQDN on &productname; 16</meta>
+      <meta name="social-descr" its:translate="yes">Set up an FQDN for unique server identification
+       </meta>
+
+      <!-- Search -->
+      <meta name="description" its:translate="yes">Use an FQDN as a unique and absolute digital address to ensure Internet traffic, e-mails and security certificates reach a specific server without any risk of ambiguity or misdirection</meta>
+      <abstract>
+        <para>A Fully Qualified Domain Name (FQDN) is an absolute network identifier specifying a host's exact position within the Domain Name System hierarchy in &productname;. By combining a host name with its complete domain path, an FQDN ensures unambiguous network addressing across global networks, enables SSL/TLS certificate validation and guarantees reliable mail delivery without misdirection.</para>
+      </abstract>
+    </merge>
+    <module resourceref="_about-fqdn"></module>
+    <module resourceref="_configure-fqdn"></module>
+    <module resourceref="_fqdn-troubleshooting"></module>
+    <module resourceref="_more-info-fqdn"></module>
+         <module resourceref="_legal"/>
+    <module resourceref="_gfdl">
+      <output renderas="appendix"/>
+    </module>
+  </structure>
+</assembly>

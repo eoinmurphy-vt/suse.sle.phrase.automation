@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This file originates from the project https://github.com/openSUSE/doc-kit -->
+<!-- This file can be edited downstream. -->
+<?xml-stylesheet href="urn:x-suse:xslt:profiling:docbook51-profile.xsl"
+ type="text/xml"
+ title="Profiling step"?>
+<!DOCTYPE article [
+  <!ENTITY % entities SYSTEM "../common/generic-entities.ent">
+  %entities;
+]>
+<topic xml:id="reference-transactional-update-usage" xml:lang="en"
+  role="reference"
+  xmlns="http://docbook.org/ns/docbook" version="5.1"
+  xmlns:its="http://www.w3.org/2005/11/its"
+  xmlns:xi="http://www.w3.org/2001/XInclude"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+  <info>
+    <meta name="maintainer" content="tbazant@suse.com" its:translate="no"/>
+    <title>Usage of the &tr-up; command</title>
+    <abstract>
+      <para>
+        The &tr-up; command enables the atomic installation or removal of
+        updates. Updates are applied only if all can be successfully installed.
+        &tr-up; creates a snapshot of your system and uses it to update the
+        system. Later you can restore this snapshot. All changes become active
+        only after reboot.
+      </para>
+    </abstract>
+  </info>
+  <para>
+    The &tr-up; command syntax is as follows:
+  </para>
+<screen>
+transactional-update <option>[option]</option> <replaceable>[general_command]</replaceable> <replaceable>[package_command]</replaceable> <replaceable>standalone_command</replaceable>
+</screen>
+  <note>
+    <title>Running &tr-up; without arguments</title>
+    <para>
+      If you do not specify any command or option while running the &tr-up;
+      command, the system updates itself.
+    </para>
+  </note>
+  <para>
+    Possible command parameters are described further.
+  </para>
+  <variablelist>
+    <title>&tr-up; options</title>
+    <varlistentry>
+      <term><option>--interactive, -i</option></term>
+      <listitem>
+        <para>
+          Can be used along with a package command to turn on interactive mode.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--non-interactive, -n</option></term>
+      <listitem>
+        <para>
+          Can be used along with a package command to turn on non-interactive
+          mode.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry xml:id="transactional-update-continue">
+      <term><option>--continue [<replaceable>number</replaceable>], -c</option></term>
+      <listitem>
+        <para>
+          The <option>--continue</option> option is for making multiple changes
+          to the root file system without rebooting. Refer to
+          <xref linkend="transactional-update-no-reboot"/> for more details.
+        </para>
+        <para>
+          Another useful feature of the <option>--continue</option> option is
+          that you may select any existing snapshot as the base for your new
+          snapshot. The following example demonstrates running &tr-up; to
+          install a new package in a new snapshot, and then
+          running it again to install another package to the same snapshot:
+        </para>
+<screen>&prompt.sudo;<command>transactional-update pkg install <replaceable>package_1</replaceable></command></screen>
+<screen>&prompt.sudo;<command>transactional-update --continue pkg install <replaceable>package_2</replaceable></command></screen>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--no-selfupdate</option></term>
+      <listitem>
+        <para>
+          Disables self-updating of &tr-up;.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--drop-if-no-change, -d</option></term>
+      <listitem>
+        <para>
+          Discards the snapshot created by &tr-up; if there were no changes to
+          the root file system. If there are changes to the <filename>
+          /etc</filename> directory, those changes merged back to the current
+          file system.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--quiet</option></term>
+      <listitem>
+        <para>
+          The &tr-up; command does not output to <literal>stdout</literal> .
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--help, -h</option></term>
+      <listitem>
+        <para>
+          Prints help for the &tr-up; command.
+        </para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term><option>--version</option></term>
+      <listitem>
+        <para>
+          Displays the version of the &tr-up; command.
+        </para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+  <section xml:id="transactional-update-general">
+    <title>General commands</title>
+    <para>
+      This section lists general-purpose commands of &tr-up;. You can use several general commands simultaneously and also pair them with one package management command. 
+    </para>
+    <variablelist>
+    <varlistentry>
+    <term><command>apply</command></term>
+    <listitem>
+    <para>
+    By mounting the current state of <filename>/etc</filename>, <filename>/usr</filename> and <filename>/boot</filename> directories to the newly created snapshot, the command enables you to modify the system without the need to reboot after the operation is complete. Keep in mind that &systemd; services are not restarted automatically and you have to do it manually.
+    </para>
+    </listitem>
+    </varlistentry>
+      <varlistentry>
+        <term><command>grub.cfg</command></term>
+        <listitem>
+          <para>
+            Use this command to rebuild the GRUB boot loader configuration file.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><command>bootloader</command></term>
+        <listitem>
+          <para>
+            The command reinstalls the boot loader.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><command>initrd</command></term>
+        <listitem>
+          <para>
+            Use the command to rebuild <literal>initrd</literal>.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><command>kdump</command></term>
+        <listitem>
+          <para>
+            In case you perform changes to your hardware or storage, you may need
+            to rebuild the Kdump initrd.
+          </para>
+        </listitem>
+      </varlistentry>      
+      <varlistentry>
+        <term><command>reboot</command></term>
+        <listitem>          
+          <para>
+The behavior of <command>reboot</command> depends on the 
+configuration and changes performed to the system. If 
+<command>soft-reboot</command> is enabled, only the user 
+space may be restarted without rebooting the hardware and kernel. 
+The enabling and configuration of <command>soft-reboot</command> 
+are described in <xref linkend="transactional-update-soft-reboot"/>.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><command>run <replaceable>&lt;command&gt;</replaceable></command></term>
+        <listitem>
+          <para>
+            Runs the provided command in a new snapshot.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><command>shell</command></term>
+        <listitem>
+          <para>
+            Opens a read-write shell in the new snapshot before exiting. The
+            command is typically used for debugging purposes.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><command>setup-fips</command></term>
+        <listitem>
+          <para>
+            The command performs all changes needed to enable FIPS on your system.
+          </para>
+        </listitem>
+      </varlistentry>
+      <varlistentry>
+        <term><command>setup-selinux</command></term>
+        <listitem>
+          <para>
+            Installs and enables targeted &selnx; policy.
+          </para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+</topic>
