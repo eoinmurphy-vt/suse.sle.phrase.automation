@@ -59,6 +59,37 @@
         <para>
           ルートファイルシステムは書き込み保護されています。更新は新しいスナップショットにアトミックに適用されます。スナップショットは再起動後に有効になります。
         </para>
+        <important os="sles4sap">
+          <title>従来の&sap;ワークロードでは、不変モードはサポートされていません。</title>
+          <para>
+            従来の&sap;ソフトウェアスタックを不変モードで実行することはサポートされていません。以下の項目が含まれます。
+          </para>
+          <itemizedlist>
+            <listitem>
+              <para>
+                <package>saptune</package>や<package>Trento</package>を含む&sap;固有のパッケージ
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                &sap;パターン
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                &sap;向けの&ansible;自動化
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                &hana;、&s4h;、および&netweaver;の実行
+              </para>
+            </listitem>
+          </itemizedlist>
+          <para>
+            コンテナ内で実行される&sap;ソフトウェア（&sap; Edge Integration Cellなど）は、不変モードでサポートされています。
+          </para>
+        </important>
       </listitem>
     </varlistentry>
   </variablelist>
