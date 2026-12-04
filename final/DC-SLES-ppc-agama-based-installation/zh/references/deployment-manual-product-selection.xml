@@ -59,6 +59,37 @@
         <para>
           根文件系统是写保护的。更新以原子方式应用于新快照。重启后，该快照将生效。
         </para>
+        <important os="sles4sap">
+          <title>传统 &sap; 工作负载不支持不可变模式</title>
+          <para>
+            不支持在不可变模式下运行传统 &sap; 软件栈。这些浏览器包括：
+          </para>
+          <itemizedlist>
+            <listitem>
+              <para>
+                &sap; 专用软件包，包括 <package>saptune</package> 和 <package>Trento</package>
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                &sap; 模式
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                用于 &sap; 的 &ansible; 自动化
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                执行 &hana;、&s4h; 和 &netweaver;
+              </para>
+            </listitem>
+          </itemizedlist>
+          <para>
+            支持在不可变模式下运行容器中的 &sap; 软件（例如 &sap; Edge Integration Cell）。
+          </para>
+        </important>
       </listitem>
     </varlistentry>
   </variablelist>

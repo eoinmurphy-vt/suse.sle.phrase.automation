@@ -59,6 +59,37 @@
         <para>
           O sistema de arquivos raiz é protegido contra gravação. As atualizações são aplicadas atomicamente a um novo instantâneo. O instantâneo torna-se ativo após uma reinicialização.
         </para>
+        <important os="sles4sap">
+          <title>O modo imutável não é suportado para cargas de trabalho tradicionais do &sap;</title>
+          <para>
+            A execução de pilhas de software tradicionais do &sap; no modo imutável não é suportada. Isso inclui o seguinte:
+          </para>
+          <itemizedlist>
+            <listitem>
+              <para>
+                Pacotes específicos do &sap;, incluindo <package>saptune</package> e <package>Trento</package>
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Padrões do &sap;
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Automação do &ansible; para &sap;
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Execução do &hana;, &s4h; e &netweaver;
+              </para>
+            </listitem>
+          </itemizedlist>
+          <para>
+            O software &sap; executado em contêineres (como o &sap; Edge Integration Cell) é suportado no modo imutável.
+          </para>
+        </important>
       </listitem>
     </varlistentry>
   </variablelist>
