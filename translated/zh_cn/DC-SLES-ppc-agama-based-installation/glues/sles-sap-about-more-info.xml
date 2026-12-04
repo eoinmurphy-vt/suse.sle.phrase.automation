@@ -28,7 +28,7 @@
     </listitem>
     <listitem>
       <para>
-        <link xlink:href="https://documentation.suse.com/sles-sap/{{ent:productnumber}}/html/SLE-comparison/">迁移至 &suselinux; 16：与 &slea; 15</link> 的关键技术差异
+        <link xlink:href="https://documentation.suse.com/sles-sap/{{ent:productnumber}}/html/SLE-comparison/">迁移至 &suselinux; 16：与 &slea; 15 的关键技术差异</link>
       </para>
     </listitem>
     <listitem>
