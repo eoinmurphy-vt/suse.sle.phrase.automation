@@ -30,7 +30,7 @@
     <title>&agama; Sélection du produit dans le programme d'installation</title>
     <mediaobject>
       <textobject role="description">
-        <phrase>Capture d'écran de l'installateur &agama; montrant la sélection du produit. Il permet d'installer &slsa; et &sles4sapa; en mode standard ou immuable.</phrase>
+        <phrase>Capture d'écran du programme d'installation &agama; montrant la sélection du produit. Il permet d'installer &slsa; et &sles4sapa; en mode standard ou immuable.</phrase>
       </textobject>
       <imageobject role="fo">
         <imagedata fileref="agama-installation-sles-select-product.png" width="100%"/>
@@ -59,6 +59,37 @@
         <para>
           Le système de fichiers racine est protégé contre l'écriture. Les mises à jour sont appliquées de manière atomique sur un nouvel instantané. L'instantané devient actif après un redémarrage.
         </para>
+        <important os="sles4sap">
+          <title>Le mode immuable n'est pas pris en charge pour les charges de travail &sap; traditionnelles</title>
+          <para>
+            L'exécution de piles logicielles &sap; traditionnelles en mode immuable n'est pas prise en charge. Il s'agit principalement des navigateurs suivants :
+          </para>
+          <itemizedlist>
+            <listitem>
+              <para>
+                Paquets spécifiques à &sap; incluant <package>saptune</package> et <package>Trento</package>
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Modèles &sap;
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Automatisation &ansible; pour &sap;
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Exécution de &hana;, &s4h; et &netweaver;
+              </para>
+            </listitem>
+          </itemizedlist>
+          <para>
+            Les logiciels &sap; s'exécutant dans des conteneurs (comme &sap; Edge Integration Cell) sont pris en charge en mode immuable.
+          </para>
+        </important>
       </listitem>
     </varlistentry>
   </variablelist>
