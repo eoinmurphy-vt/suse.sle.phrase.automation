@@ -30,7 +30,7 @@
     <title>&agama; selección del producto del instalador</title>
     <mediaobject>
       <textobject role="description">
-        <phrase>Captura de pantalla del instalador &agama; que muestra la selección del producto. Permite instalar &slsa; y &sles4sapa; en modo estándar o inmutable.</phrase>
+        <phrase>Captura de pantalla del instalador de &agama; que muestra la selección del producto. Permite instalar &slsa; y &sles4sapa; en modo estándar o inmutable.</phrase>
       </textobject>
       <imageobject role="fo">
         <imagedata fileref="agama-installation-sles-select-product.png" width="100%"/>
@@ -59,6 +59,37 @@
         <para>
           El sistema de archivos root está protegido contra escritura. Las actualizaciones se aplican de forma atómica a una nueva instantánea. La instantánea se activa tras reiniciar.
         </para>
+        <important os="sles4sap">
+          <title>El modo inmutable no es compatible con cargas de trabajo tradicionales de &sap;</title>
+          <para>
+            No se admite la ejecución de pilas de software tradicionales de &sap; en modo inmutable. incluidos:
+          </para>
+          <itemizedlist>
+            <listitem>
+              <para>
+                Paquetes específicos de &sap; que incluyen <package>saptune</package> y <package>Trento</package>
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Patrones de &sap;
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Automatización de &ansible; para &sap;
+              </para>
+            </listitem>
+            <listitem>
+              <para>
+                Ejecución de &hana;, &s4h; y &netweaver;
+              </para>
+            </listitem>
+          </itemizedlist>
+          <para>
+            El software de &sap; que se ejecuta en contenedores (como &sap; Edge Integration Cell) es compatible en modo inmutable.
+          </para>
+        </important>
       </listitem>
     </varlistentry>
   </variablelist>
